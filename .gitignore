@@ -1,3 +1,6 @@
 __pycache__/
 *.db
 node_modules/
+website_source/*.html
+website_source/website/*
+!website_source/website/3d.html
