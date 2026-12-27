@@ -112,6 +112,25 @@ body[data-screen=teacher] .controls button{flex-basis:70px;font-size:13px;paddin
 @media(min-width:1600px){body{font-size:26px}#title{font-size:32px}h2{font-size:28px}#task{font-size:32px}#question{font-size:44px}#options button,.controls button.choice{font-size:40px;min-height:100px}button,input{min-height:72px}.note{font-size:20px}.tiles{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}body[data-screen=teacher] #captions{font-size:30px}}
 @media(max-width:260px){body{font-size:13px}header{gap:4px;padding:4px}#title{font-size:13px}#call{padding:4px 6px}button,input{min-height:40px;padding:4px 6px}#panel{padding:4px}.tiles,#options{grid-template-columns:1fr}#question{font-size:17px}#options button{font-size:17px}.note,#nowebgl{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}#hand,#hand.tap,#hand.swipe,#hand.drag,.point,#stars.pop,#party b{animation:none!important}}
+/* same look as the Padhai Saathi home page: colours and shape only, sizes unchanged */
+body{font-family:'Noto Sans Devanagari','Nirmala UI','Mangal',system-ui,sans-serif;background:#fff3d1;color:#2a1a4a}
+header{background:#2a1a4a}
+#back{border-color:#8d7fb0}
+#call{background:#ffc53d;border-color:#ffc53d;color:#2a1a4a}
+button,input,select{border-color:#e6d3a3;border-radius:18px;color:#2a1a4a}
+button{border-bottom-width:4px;box-shadow:none}
+button:active:not(:disabled){box-shadow:none;border-bottom-width:2px}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible,#captions:focus-visible{outline-color:#0b57d0}
+#back{color:#fff}
+button.main{background:#b5135b;border-color:#800d40;color:#fff}
+[aria-selected=true]{background:#2a1a4a;border-color:#2a1a4a;color:#fff}
+[aria-pressed=true]{background:#ffc53d;border-color:#2a1a4a}
+.tile{border-left-width:2px;border-bottom-width:6px}
+.tile.maths{border-color:#1d5fd1;color:#1d5fd1}.tile.science{border-color:#14703f;color:#14703f}.tile.reading{border-color:#a34a06;color:#a34a06}
+#chips button{background:#fff}
+#options button.wrong{background:#fff0c2;border-color:#8a6100;color:#553c00}
+#options button.right{background:#d6f4dc;border-color:#1f7a3a;color:#0f4a22}
+details{border:2px solid #e6d3a3;border-radius:18px}
 </style>
 <header>
 <button type="button" id="back" hidden aria-label="घरी जा">🏠</button>

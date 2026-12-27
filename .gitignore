@@ -1,4 +1,5 @@
 __pycache__/
+!website_source/website/start_website.bat
 *.db
 node_modules/
 website_source/*.html

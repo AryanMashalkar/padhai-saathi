@@ -12,6 +12,13 @@ An offline learning companion prototype for government-school children, in Marat
 
 Run the laptop demo: `cd laptop_demo`, `pip install -r requirements.txt`, then `python demo_screen/app.py`.
 
+## Screens
+![Phone screens](screenshots/phone.png)
+![Laptop view](screenshots/laptop.png)
+<img src="screenshots/progress.png" width="320" alt="Progress screen with sample data">
+
+**Progress analytics:** questions answered, first-try accuracy, chapters practised, stars, subject bars, chapters to revise and recent tests. It stays on the device; nothing is sent anywhere. The progress screenshot shows sample data.
+
 ## Status
 Prototype. Lessons and questions are our own drafts and have **not been reviewed by a teacher**.
 Language textbook lessons are not written yet. Accuracy figures come from simulated children only.
