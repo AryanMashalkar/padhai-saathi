@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="mr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>पढाई साथी · Padhai Saathi</title>
+<link rel="stylesheet" href="/static/app.css">
+<header>
+  <b class="logo">पढाई साथी</b>
+  <nav>
+    <button data-view="live">Live diagnosis</button>
+    <button data-view="teacher">Teacher</button>
+    <button data-view="child">Child only</button>
+    <button data-view="paper">Paper sheet</button>
+    <button data-view="slips">Parent slips</button>
+    <button data-view="schools">Schools</button>
+    <button data-view="proof">Proof</button>
+    <button data-view="cost">Cost</button>
+    <button data-view="record">Record voice</button>
+    <button data-view="pilot">Before/after test</button>
+  </nav>
+  <span class="badge">Simulated data · runs on this laptop</span>
+  <button id="lang">English</button>
+  <button id="reset">New story</button>
+</header>
+<p id="error" hidden></p>
+<main>
+  <section id="child" class="phone">
+    <div id="skill" class="chip"></div>
+    <div id="question"></div>
+    <button id="say" class="ghost">🔊 ऐक</button>
+    <button id="mic" class="ghost">🎤 बोलून उत्तर दे (needs internet)</button><small id="heard"></small>
+    <div id="options"></div>
+    <div id="feedback"></div>
+    <button id="next" class="big" hidden>पुढचा प्रश्न →</button>
+    <form id="ask"><input maxlength="300" placeholder="प्रश्न विचार… उदा. हातचा म्हणजे काय?"><button>विचार</button></form>
+    <div id="answer"></div>
+    <button id="auto" class="ghost">▶ Play a child who forgets to carry</button>
+  </section>
+  <section id="map">
+    <div id="verdict" class="card"></div>
+    <svg id="graph" viewBox="0 0 900 460"></svg>
+    <div class="legend"><i class="secure"></i>knows it <i class="developing"></i>not sure yet <i class="weak"></i>gap <i class="unchecked"></i>not checked</div>
+    <ol id="trail"></ol>
+  </section>
+  <section id="teacher">
+    <div id="stats"></div>
+    <div class="columns">
+      <div class="card"><div class="row"><h2 id="planTitle"></h2><button onclick="print()">Print</button></div><div id="plan"></div></div>
+      <div class="card"><h2 id="groupsTitle"></h2><div id="groups"></div>
+        <h2 id="followTitle"></h2><button id="after" class="big">Simulate tomorrow's session</button><div id="follow"></div></div>
+    </div>
+    <div class="card"><h2 id="heatTitle"></h2><div id="heat"></div></div>
+  </section>
+  <section id="more"></section>
+</main>
+<script src="/static/voice.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/more.js"></script>
+</html>

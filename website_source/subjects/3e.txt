@@ -1,0 +1,12 @@
+@3e 0|
+M Use "a" before a consonant sound and "an" before a vowel sound ~ Add "s" to make many words plural ~ A sentence starts with a capital letter and ends with a full stop
+Q Choose the right word: ___ apple|an|a|two
+Q Choose the right word: ___ book|a|an|some of
+Q What is the plural of "cat"?|cats|cates|cat
+Q What is the opposite of "big"?|small|tall|long
+Q What is the opposite of "hot"?|cold|warm|dry
+Q Fill in: She ___ a girl.|is|are|am
+Q Fill in: I ___ happy.|am|is|are
+Q Which one is a naming word?|table|run|quickly
+Q Fill in: They ___ my friends.|are|is|am
+Q Which letter starts a sentence?|a capital letter|a small letter|a number

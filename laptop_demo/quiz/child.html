@@ -1,0 +1,45 @@
+<!doctype html><html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>वर्ग स्पर्धा</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#f6f4ee;color:#1d2433;font-size:18px}
+header{background:#253060;color:#fff;padding:14px 16px;font-weight:700;display:flex;justify-content:space-between}
+main{max-width:520px;margin:0 auto;padding:18px}
+input,button{font:inherit;width:100%;box-sizing:border-box;padding:16px;border-radius:14px;border:2px solid #b9c1d6;margin-top:10px;background:#fff;color:inherit}
+button{font-weight:700;min-height:60px}button.main{background:#2b59c3;border-color:#2b59c3;color:#fff}
+h1{font-size:24px;line-height:1.4}.big{font-size:72px;text-align:center;margin:10px}.err{color:#a3231f}p{line-height:1.5}
+</style></head><body><header><span>पढाई साथी · स्पर्धा</span><span id="score"></span></header><main id="app"></main>
+<script>
+const $=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+const app=document.getElementById("app");let token=sessionStorage.getItem("quiz")||"",shown="";
+const mr=n=>String(n).replace(/\d/g,d=>"०१२३४५६७८९"[d]);
+async function api(path,body){
+  const r=await fetch(path,{method:body?"POST":"GET",headers:{"Content-Type":"application/json","X-Player":token},body:body?JSON.stringify(body):undefined});
+  const d=await r.json();if(!r.ok)throw Object.assign(new Error(d.error),{status:r.status});return d}
+function joinForm(message=""){
+  if(shown==="join")return;shown="join";document.getElementById("score").textContent="";
+  const code=$("input",{id:"code",inputMode:"numeric",maxLength:4,placeholder:"खोलीचा क्रमांक (४ अंक)",ariaLabel:"खोलीचा क्रमांक"});
+  const name=$("input",{id:"name",maxLength:16,placeholder:"टोपणनाव किंवा हजेरी क्रमांक",ariaLabel:"टोपणनाव"});
+  const err=$("p",{className:"err",role:"alert",textContent:message});
+  app.replaceChildren($("h1",{textContent:"स्पर्धेत ये"}),$("form",{onsubmit:async e=>{e.preventDefault();try{token=(await api("/api/join",{code:code.value,name:name.value})).token;sessionStorage.setItem("quiz",token);shown="";refresh()}catch(x){err.textContent=x.message}}},code,name,$("button",{className:"main",textContent:"आत ये"})),err);
+}
+function draw(v){
+  const key=[v.stage,v.done].join();if(key===shown)return;shown=key;
+  document.getElementById("score").textContent=v.stage==="lobby"?v.name:"गुण "+mr(v.score);
+  if(v.stage==="lobby")return app.replaceChildren($("h1",{textContent:"तू आत आलास. शिक्षक सुरू करतील तोपर्यंत थांब."}));
+  if(v.stage==="done"){
+    const medal=["🥇","🥈","🥉"][v.place-1]||"🌟";
+    return app.replaceChildren($("div",{className:"big",textContent:medal}),$("h1",{textContent:v.place?"शाब्बास! तुझा क्रमांक "+mr(v.place)+" वा.":"छान प्रयत्न!"}),$("p",{textContent:"तुझे गुण: "+mr(v.score)+" / "+mr(v.total*10)}));
+  }
+  if(!v.question)return app.replaceChildren($("h1",{textContent:"सर्व प्रश्न झाले. इतरांसाठी थांब."}));
+  const q=v.question;
+  app.replaceChildren($("p",{textContent:"प्रश्न "+mr(v.done+1)+" / "+mr(v.total)}),$("h1",{textContent:q.prompt}),...q.options.map(o=>$("button",{textContent:o.text,onclick:async e=>{
+    app.querySelectorAll("button").forEach(b=>b.disabled=true);e.target.className="main";
+    try{await api("/api/answer",{item:q.id,option:o.id})}catch(x){shown=""}refresh()}})));
+}
+let busy=false;
+async function refresh(){
+  if(!token)return joinForm();if(busy)return;busy=true;
+  try{draw(await api("/api/me"))}catch(x){if(x.status===404){token="";sessionStorage.removeItem("quiz");shown="";joinForm()}}
+  busy=false;
+}
+refresh();setInterval(refresh,1000);
+</script></body></html>

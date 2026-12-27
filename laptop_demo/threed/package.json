@@ -1,0 +1,8 @@
+{
+  "name": "padhai-saathi-3d",
+  "private": true,
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

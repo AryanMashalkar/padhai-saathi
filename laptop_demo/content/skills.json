@@ -1,0 +1,198 @@
+[
+  {
+    "id": "m_count_100",
+    "subject": "maths",
+    "grade": 1,
+    "name": {
+      "mr": "१०० पर्यंतच्या संख्या",
+      "en": "Numbers up to 100"
+    },
+    "prerequisites": []
+  },
+  {
+    "id": "m_place_value",
+    "subject": "maths",
+    "grade": 2,
+    "name": {
+      "mr": "दशक आणि एकक",
+      "en": "Tens and ones"
+    },
+    "prerequisites": [
+      "m_count_100"
+    ]
+  },
+  {
+    "id": "m_compare",
+    "subject": "maths",
+    "grade": 2,
+    "name": {
+      "mr": "लहान-मोठी संख्या",
+      "en": "Comparing numbers"
+    },
+    "prerequisites": [
+      "m_place_value"
+    ]
+  },
+  {
+    "id": "m_add_no_carry",
+    "subject": "maths",
+    "grade": 2,
+    "name": {
+      "mr": "बेरीज (हातचा नाही)",
+      "en": "Addition without carrying"
+    },
+    "prerequisites": [
+      "m_place_value"
+    ]
+  },
+  {
+    "id": "m_sub_no_borrow",
+    "subject": "maths",
+    "grade": 2,
+    "name": {
+      "mr": "वजाबाकी (हातचा नाही)",
+      "en": "Subtraction without borrowing"
+    },
+    "prerequisites": [
+      "m_place_value"
+    ]
+  },
+  {
+    "id": "m_add_carry",
+    "subject": "maths",
+    "grade": 3,
+    "name": {
+      "mr": "हातच्याची बेरीज",
+      "en": "Addition with carrying"
+    },
+    "prerequisites": [
+      "m_place_value",
+      "m_add_no_carry"
+    ]
+  },
+  {
+    "id": "m_sub_borrow",
+    "subject": "maths",
+    "grade": 3,
+    "name": {
+      "mr": "हातच्याची वजाबाकी",
+      "en": "Subtraction with borrowing"
+    },
+    "prerequisites": [
+      "m_place_value",
+      "m_sub_no_borrow"
+    ]
+  },
+  {
+    "id": "m_mul_groups",
+    "subject": "maths",
+    "grade": 3,
+    "name": {
+      "mr": "गुणाकार म्हणजे समान गट",
+      "en": "Multiplication as equal groups"
+    },
+    "prerequisites": [
+      "m_add_no_carry"
+    ]
+  },
+  {
+    "id": "m_division",
+    "subject": "maths",
+    "grade": 3,
+    "name": {
+      "mr": "समान वाटणी (भागाकार)",
+      "en": "Division as equal sharing"
+    },
+    "prerequisites": [
+      "m_mul_groups",
+      "m_sub_no_borrow"
+    ]
+  },
+  {
+    "id": "m_mul_2digit",
+    "subject": "maths",
+    "grade": 4,
+    "name": {
+      "mr": "दोन अंकी संख्येचा गुणाकार",
+      "en": "Multiplying a two-digit number"
+    },
+    "prerequisites": [
+      "m_mul_groups",
+      "m_add_carry"
+    ]
+  },
+  {
+    "id": "m_fraction",
+    "subject": "maths",
+    "grade": 4,
+    "name": {
+      "mr": "अपूर्णांक",
+      "en": "Fractions"
+    },
+    "prerequisites": [
+      "m_division",
+      "m_compare"
+    ]
+  },
+  {
+    "id": "r_letters",
+    "subject": "reading",
+    "grade": 1,
+    "name": {
+      "mr": "अक्षर ओळख",
+      "en": "Recognising letters"
+    },
+    "prerequisites": []
+  },
+  {
+    "id": "r_words",
+    "subject": "reading",
+    "grade": 2,
+    "name": {
+      "mr": "शब्द वाचन",
+      "en": "Reading words"
+    },
+    "prerequisites": [
+      "r_letters"
+    ]
+  },
+  {
+    "id": "r_sentence",
+    "subject": "reading",
+    "grade": 2,
+    "name": {
+      "mr": "वाक्य वाचन",
+      "en": "Reading a sentence"
+    },
+    "prerequisites": [
+      "r_words"
+    ]
+  },
+  {
+    "id": "r_passage",
+    "subject": "reading",
+    "grade": 3,
+    "name": {
+      "mr": "उतारा वाचून समजणे",
+      "en": "Understanding a short passage"
+    },
+    "prerequisites": [
+      "r_sentence"
+    ]
+  },
+  {
+    "id": "m_word_problem",
+    "subject": "maths",
+    "grade": 4,
+    "name": {
+      "mr": "शाब्दिक उदाहरणे",
+      "en": "Word problems"
+    },
+    "prerequisites": [
+      "m_add_carry",
+      "m_sub_borrow",
+      "m_mul_groups",
+      "r_sentence"
+    ]
+  }
+]

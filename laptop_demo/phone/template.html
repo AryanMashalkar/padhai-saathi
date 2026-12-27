@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="mr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padhai Saathi</title>
+<style>
+body{margin:0 auto;max-width:520px;font:17px system-ui,"Noto Sans Devanagari",sans-serif;background:#f6f3ec;color:#1d2433;padding:12px}
+header,.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header b{font-size:22px;margin-right:auto}
+button,select{font:inherit;border:1px solid #c5cad8;border-radius:12px;padding:10px 14px;background:#fff;color:inherit}
+.card{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0001}
+#q{font-size:28px;font-weight:700;text-align:center;margin:12px 0}
+#opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}#opts button{font-size:28px;padding:20px}
+.right{background:#dff5e8!important;border-color:#2e9e5b!important}.wrong{background:#fde8e8!important;border-color:#d64545!important}
+.big{background:#2b59c3;color:#fff;width:100%;margin-top:10px}small{color:#5a6275}
+.sticks{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.sticks i{display:inline-block;width:5px;height:36px;background:#b7791f;margin:0 2px;border-radius:3px}.sticks span:first-child{border:3px solid #2e9e5b;border-radius:8px;padding:4px}
+button:focus-visible,select:focus-visible{outline:5px solid #e3a008}
+#opts button{overflow-wrap:anywhere}
+@media(min-width:700px){body{max-width:760px}}
+@media(min-width:1400px){body{max-width:1200px;font-size:28px}#q{font-size:56px}#opts button{font-size:48px;padding:32px}}
+@media(max-width:260px){body{padding:4px;font-size:12px}header,.row,.card~.card,#sheet,body>small,#say,#mic,#heard{display:none}.card{margin:0;padding:6px;border-radius:10px}#q{font-size:15px;margin:4px 0}#opts{gap:4px}#opts button{font-size:15px;padding:8px 2px}#fb{font-size:11px}.sticks,.sticks~*,#fb p{display:none}.big{padding:6px}}
+</style>
+<header><b>पढाई साथी</b><select id="subject" aria-label="subject"><option value="maths">गणित (३-५)</option><option value="reading">वाचन</option><option value="maths_plus">Maths 1-8</option><option value="english">English</option><option value="hindi">हिंदी</option><option value="marathi_plus">मराठी शब्द</option><option value="science">Science</option><option value="social">Social studies</option></select><button id="lang">हिंदी</button></header>
+<div class="row"><select id="who" aria-label="child code"></select><button id="add">+ नवीन मूल</button><select id="grade" aria-label="class"><option value="1">Class 1</option><option value="2">Class 2</option><option value="3">Class 3</option><option value="4" selected>Class 4</option><option value="5">Class 5</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option></select></div>
+<div class="card"><div id="q"></div><button id="say">🔊</button><button id="mic">🎤</button> <small id="heard"></small><div id="opts"></div><div id="fb"></div><button id="next" class="big" hidden>पुढे →</button></div>
+<div class="card"><b>शिक्षकांसाठी</b><p id="why"></p><p id="plan"></p></div>
+<div class="card"><b>वर्ग</b><div id="class"></div><button id="erase">सर्व माहिती पुसा</button></div>
+<div class="card"><b>Add a chapter (teachers)</b><p><small>A spreadsheet saved as CSV: subject, class, topic, question, right answer, wrong 1, wrong 2, wrong 3. At least 2 questions a topic. Check your answers: the app cannot. A new file replaces the earlier one.</small></p><input id="sheet" type="file" accept=".csv,text/csv" aria-label="question sheet"><p id="loaded"></p></div>
+<small>This phone alone: no laptop, no internet. Answers stay on this phone under a code, never a name. Demo only: ask guardians before using it with a child. All questions are unchecked student drafts, not matched to any board's syllabus.</small>
+<script>/*ENGINE*/</script>
+<script>/*VOICE*/</script>
+<script>/*IMPORT*/</script>
+<script>
+"use strict";
+const DATA = /*DATA*/;
+const $ = (s) => document.querySelector(s);
+// chapters a teacher has added on this device
+try {
+  const added = localStorage.getItem("chapters");
+  if (added) {
+    const more = fromSheet(added);
+    DATA.skills.push(...more.skills); DATA.items.push(...more.items);
+    for (const name of new Set(more.skills.map((s) => s.subject))) $("#subject").add(new Option(name.slice(2) + " (added)", name));
+  }
+} catch { localStorage.removeItem("chapters"); }
+const E = makeEngine(DATA);
+const load = () => JSON.parse(localStorage.getItem("saathi") || '{"children":{}}');
+const save = (s) => localStorage.setItem("saathi", JSON.stringify(s));
+let lang = "mr", item;
+const code = () => $("#who").value, subject = () => $("#subject").value;
+// a subject that starts later than the chosen class is opened at its first class
+const grade = () => Math.max(Number($("#grade").value), Math.min(...DATA.skills.filter((s) => s.subject === subject()).map((s) => s.grade)));
+const inEnglish = () => ["maths_plus", "english", "science", "social"].includes(subject());
+const historyOf = (c) => load().children[c] || [];
+const prompt = (i) => (lang === "hi" && DATA.hindi.prompts[i.id]) || i.prompt.mr;
+// a recorded human voice works in aeroplane mode on any phone
+function play(id) {
+  if (lang !== "mr" || !DATA.audio[id]) return false;
+  new Audio(DATA.audio[id]).play().catch(() => {});
+  return true;
+}
+function addChild() {
+  const s = load(), c = "मूल " + (Object.keys(s.children).length + 1);
+  s.children[c] = []; save(s); list(c);
+}
+function list(pick) {
+  const names = Object.keys(load().children);
+  $("#who").replaceChildren(...names.map((n) => new Option(n, n)));
+  $("#who").value = pick || names[0];
+  show();
+}
+function show() {
+  item = E.nextItem(historyOf(code()), grade(), subject()).item;
+  $("#q").textContent = prompt(item);
+  $("#fb").textContent = ""; $("#heard").textContent = ""; $("#next").hidden = true;
+  $("#opts").replaceChildren(...item.options.map((o) => { const b = document.createElement("button"); b.textContent = o.text; b.onclick = () => choose(o, b); return b; }));
+  report();
+  $("#opts button").focus({ preventScroll: true });
+}
+function states(text, answer) {
+  const esc = answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), edge = "[\\s.,?!‘’'\":;=+×÷−–।()-]";
+  return new RegExp(`(^|${edge})${esc}($|${edge})`).test(text);
+}
+function hint(o) {
+  const right = item.options.find((x) => x.id === item.answer).text, card = DATA.lessons.find((c) => c.skill === item.skill);
+  const own = lang === "hi" ? DATA.hindi.hints[item.skill] : null;
+  const choices = [own, lang === "mr" && card && card.body.mr, DATA.hints[item.skill]];
+  return choices.find((t) => t && !states(t, right)) || "पुन्हा सावकाश विचार कर. अडले तर शिक्षकांना विचार.";
+}
+function choose(o, button) {
+  const s = load(), right = o.id === item.answer;
+  s.children[code()].push({ item: item.id, skill: item.skill, right, mis: o.misconception || null }); save(s);
+  document.querySelectorAll("#opts button").forEach((b) => (b.disabled = true));
+  button.className = right ? "right" : "wrong";
+  $("#fb").textContent = right ? "शाब्बास! 🎉" : hint(o);
+  if (!right && ["m_add_carry", "m_place_value"].includes(item.skill)) {
+    const pile = (n) => { const e = document.createElement("span"); for (let k = 0; k < n; k++) e.append(document.createElement("i")); return e; };
+    const row = document.createElement("div"); row.className = "sticks"; row.append(pile(10), pile(3)); const cap = document.createElement("p"); cap.textContent = "१० सुट्या काड्या = १ गठ्ठा. उदा. १३ = १ गठ्ठा आणि ३ सुट्या."; $("#fb").append(cap, row);
+  }
+  play(right ? "praise" : "hint_" + item.skill);
+  $("#next").hidden = false;
+  $("#next").focus({ preventScroll: true });
+  report();
+}
+function findings(c) {
+  const taught = new Set(DATA.skills.filter((s) => s.grade <= grade()).map((s) => s.id));
+  return E.diagnose(historyOf(c).filter((a) => taught.has(a.skill)), subject());
+}
+function report() {
+  const d = findings(code()), card = DATA.lessons.find((c) => c.skill === d.root_skill);
+  $("#why").textContent = d.explanation.mr;
+  $("#plan").textContent = card ? "उद्यासाठी कृती: " + card.activity.mr : "";
+  $("#class").replaceChildren(...Object.keys(load().children).map((c) => {
+    const found = findings(c), e = document.createElement("div");
+    e.textContent = `${c}: ${found.root_skill ? E.skills[found.root_skill].name.mr : "—"}`;
+    return e;
+  }));
+}
+$("#sheet").onchange = async (e) => {
+  try {
+    const text = await e.target.files[0].text(), found = fromSheet(text);
+    localStorage.setItem("chapters", text);
+    $("#loaded").textContent = `${found.items.length} questions added.`;
+    setTimeout(() => location.reload(), 900);
+  } catch (error) { $("#loaded").textContent = error.message; }
+};
+$("#next").onclick = () => { show(); play(item.id); };
+$("#add").onclick = addChild;
+$("#who").onchange = $("#subject").onchange = $("#grade").onchange = show;
+$("#lang").onclick = () => { lang = lang === "mr" ? "hi" : "mr"; $("#lang").textContent = lang === "mr" ? "हिंदी" : "मराठी"; show(); };
+$("#say").onclick = () => {
+  if (play(item.id)) return;
+  const voice = (speechSynthesis?.getVoices() || []).find((v) => v.lang.startsWith(inEnglish() ? "en" : subject() === "hindi" ? "hi" : lang)) || (speechSynthesis?.getVoices() || []).find((v) => !inEnglish() && v.lang.startsWith("hi"));
+  if (!voice) return void ($("#heard").textContent = "या फोनवर आवाज नाही");
+  const u = new SpeechSynthesisUtterance(prompt(item).replace("+", " अधिक ").replace("−", " वजा ").replace("=", "")); u.voice = voice; u.lang = voice.lang; speechSynthesis.speak(u);
+};
+$("#mic").onclick = () => listen(inEnglish() ? "en-IN" : subject() === "hindi" || lang === "hi" ? "hi-IN" : "mr-IN", item, [...document.querySelectorAll("#opts button")], $("#heard"));
+$("#erase").onclick = () => { localStorage.removeItem("saathi"); addChild(); };
+// TV remote and keyboard: arrows move between buttons, 1 to 4 answer
+document.addEventListener("keydown", (e) => {
+  const answers = [...document.querySelectorAll("#opts button")];
+  if (/^[1-4]$/.test(e.key) && !answers[0].disabled) return answers[e.key - 1].click();
+  const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+  if (!step || e.target.tagName === "SELECT") return;
+  const all = [...document.querySelectorAll("button, select")].filter((b) => !b.disabled && b.offsetParent);
+  all[(all.indexOf(document.activeElement) + step + all.length) % all.length].focus();
+  e.preventDefault();
+});
+if (Object.keys(load().children).length) list(); else addChild();
+</script>
+</html>

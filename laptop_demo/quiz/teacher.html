@@ -1,0 +1,53 @@
+<!doctype html><html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>शिक्षक · वर्ग स्पर्धा</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#f6f4ee;color:#1d2433;font-size:18px}
+header{background:#253060;color:#fff;padding:14px 20px;font-weight:700}
+main{max-width:860px;margin:0 auto;padding:20px}
+select,button{font:inherit;padding:12px 18px;border-radius:12px;border:2px solid #b9c1d6;background:#fff;margin:4px}
+button.main{background:#2b59c3;border-color:#2b59c3;color:#fff;font-weight:700}
+.code{font-size:84px;font-weight:800;letter-spacing:12px;margin:4px 0}
+table{width:100%;border-collapse:collapse;background:#fff}td,th{padding:10px;border-bottom:1px solid #dde;text-align:left}
+.podium{display:flex;gap:14px;align-items:flex-end;justify-content:center;margin:20px 0}
+.podium div{background:#fff;border-radius:16px;padding:18px;text-align:center;min-width:150px;font-size:24px;box-shadow:0 2px 8px #0002}
+.podium div:first-child{order:2;padding-bottom:56px;background:#fff3c4}.podium div:nth-child(2){order:1;padding-bottom:34px}.podium div:nth-child(3){order:3}
+.cert{display:none}
+@media print{body{background:#fff}header,main{display:none}.cert{display:flex;flex-direction:column;justify-content:center;align-items:center;height:96vh;border:12px double #b8860b;page-break-after:always;text-align:center;font-size:28px}}
+</style></head><body><header>पढाई साथी · वर्ग स्पर्धा (शिक्षक)</header><main id="app"></main><div id="certs"></div>
+<script>
+const $=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+const app=document.getElementById("app");let shown="",all=false,last=null;
+const mr=n=>String(n).replace(/\d/g,d=>"०१२३४५६७८९"[d]);
+async function api(path,body){
+  const r=await fetch(path,{method:body?"POST":"GET",headers:{"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined});
+  const d=await r.json();if(!r.ok)throw new Error(d.error);return d}
+const act=(path,body={})=>api(path,body).then(()=>{shown="";refresh()},e=>alert(e.message));
+function newForm(){
+  const subject=$("select",{id:"subject",ariaLabel:"विषय"},$("option",{value:"maths",textContent:"गणित"}),$("option",{value:"reading",textContent:"वाचन"}));
+  const count=$("select",{id:"count",ariaLabel:"प्रश्न"},...[5,10,15,20].map(n=>$("option",{value:n,textContent:mr(n)+" प्रश्न",selected:n===10})));
+  return $("p",{},subject,count,$("button",{className:"main",id:"create",textContent:"नवीन खोली बनवा",onclick:()=>{all=false;act("/api/create",{subject:subject.value,count:+count.value})}}));
+}
+const table=rows=>$("table",{},$("tr",{},...["क्रमांक","नाव","गुण","सोडवले"].map(t=>$("th",{textContent:t}))),...rows.map(p=>$("tr",{},...[mr(p.rank),p.name,mr(p.score),mr(p.answered)].map(t=>$("td",{textContent:t})))));
+function certificates(rows){
+  const titles=["प्रथम क्रमांक","द्वितीय क्रमांक","तृतीय क्रमांक"];
+  document.getElementById("certs").replaceChildren(...rows.map((p,i)=>$("section",{className:"cert"},$("h1",{textContent:"पढाई साथी वर्ग स्पर्धा"}),$("p",{textContent:(i<3&&p.score>0?titles[i]:"सहभाग")+" प्रमाणपत्र"}),$("h2",{textContent:p.name}),$("p",{textContent:"शिक्षकांची सही: ______________"}))));
+}
+function draw(v){
+  const key=JSON.stringify([v,all]);if(key===shown)return;
+  // do not rebuild the form while the teacher is choosing
+  if(v.stage==="none"){if(!document.getElementById("create"))app.replaceChildren($("h1",{textContent:"वर्गात स्पर्धा घ्या"}),newForm());shown=key;return}
+  shown=key;
+  if(v.stage==="lobby")return app.replaceChildren($("p",{textContent:"मुलांनी याच वाय-फायवर हे उघडावे:"}),$("h2",{id:"join",textContent:v.join||"ipconfig चालवून लॅपटॉपचा पत्ता पाहा"}),$("p",{textContent:"खोलीचा क्रमांक"}),$("div",{className:"code",id:"code",textContent:v.code}),$("h2",{textContent:"आत आले: "+mr(v.players.length)}),$("p",{textContent:v.players.map(p=>p.name).join(" · ")}),$("button",{className:"main",id:"start",textContent:"▶ स्पर्धा सुरू करा",disabled:!v.players.length,onclick:()=>act("/api/start")}));
+  if(v.stage==="running"){
+    const finished=v.players.filter(p=>p.answered===v.total).length;
+    return app.replaceChildren($("h1",{textContent:"स्पर्धा सुरू आहे: "+mr(finished)+" / "+mr(v.players.length)+" मुलांनी पूर्ण केली"}),$("p",{},...v.players.map(p=>$("span",{textContent:p.name+" "+mr(p.answered)+"/"+mr(v.total)+"   "}))),$("button",{id:"end",textContent:"⏹ आत्ताच संपवा",onclick:()=>act("/api/end")}));
+  }
+  certificates(v.players);
+  const top=v.players.slice(0,3).filter(p=>p.score>0);
+  app.replaceChildren($("h1",{textContent:"🏆 निकाल"}),$("div",{className:"podium"},...top.map((p,i)=>$("div",{},["🥇","🥈","🥉"][i],$("br"),p.name,$("br"),mr(p.score)+" गुण"))),
+    $("button",{id:"all",textContent:all?"पूर्ण यादी लपवा":"पूर्ण यादी (फक्त शिक्षकांसाठी)",onclick:()=>{all=!all;draw(v)}}),$("button",{textContent:"🖨 प्रमाणपत्रे छापा",onclick:()=>print()}),...(all?[table(v.players)]:[]),
+    $("h2",{textContent:"पुन्हा शिकवायचे विषय"}),v.topics.length?$("ul",{id:"topics"},...v.topics.map(t=>$("li",{textContent:t.topic+": "+mr(t.asked)+" पैकी "+mr(t.wrong)+" उत्तरे चुकली"}))):$("p",{textContent:"सर्व उत्तरे बरोबर."}),newForm());
+}
+let busy=false;
+async function refresh(){if(busy)return;busy=true;try{draw(await api("/api/teacher"))}catch(e){}busy=false}
+refresh();setInterval(refresh,1000);
+</script></body></html>

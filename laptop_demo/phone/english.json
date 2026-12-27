@@ -1,0 +1,458 @@
+{
+ "skills": [
+  {
+   "id": "e_letters",
+   "subject": "english",
+   "grade": 1,
+   "name": {
+    "mr": "इंग्रजी अक्षरे",
+    "en": "English letters"
+   },
+   "prerequisites": []
+  },
+  {
+   "id": "e_sounds",
+   "subject": "english",
+   "grade": 2,
+   "name": {
+    "mr": "सुरुवातीचा आवाज",
+    "en": "First sounds"
+   },
+   "prerequisites": [
+    "e_letters"
+   ]
+  },
+  {
+   "id": "e_words",
+   "subject": "english",
+   "grade": 3,
+   "name": {
+    "mr": "इंग्रजी शब्द",
+    "en": "English words"
+   },
+   "prerequisites": [
+    "e_sounds"
+   ]
+  }
+ ],
+ "misconceptions": [
+  {
+   "id": "b_d",
+   "root_skill": "e_letters",
+   "name": {
+    "mr": "b आणि d मध्ये गोंधळ",
+    "en": "Mixes up b and d"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "e1",
+   "skill": "e_letters",
+   "prompt": {
+    "mr": "‘B’ चे लहान अक्षर कोणते?",
+    "en": "Which is the small letter of B?"
+   },
+   "answer": "b",
+   "options": [
+    {
+     "id": "a",
+     "text": "d",
+     "misconception": "b_d"
+    },
+    {
+     "id": "b",
+     "text": "b",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "p",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "q",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "skill": "e_letters",
+   "prompt": {
+    "mr": "‘D’ चे लहान अक्षर कोणते?",
+    "en": "Which is the small letter of D?"
+   },
+   "answer": "c",
+   "options": [
+    {
+     "id": "a",
+     "text": "b",
+     "misconception": "b_d"
+    },
+    {
+     "id": "b",
+     "text": "q",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "d",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "p",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "skill": "e_letters",
+   "prompt": {
+    "mr": "‘P’ चे लहान अक्षर कोणते?",
+    "en": "Which is the small letter of P?"
+   },
+   "answer": "b",
+   "options": [
+    {
+     "id": "a",
+     "text": "q",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "p",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "b",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "g",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "skill": "e_letters",
+   "prompt": {
+    "mr": "‘G’ चे लहान अक्षर कोणते?",
+    "en": "Which is the small letter of G?"
+   },
+   "answer": "a",
+   "options": [
+    {
+     "id": "a",
+     "text": "g",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "q",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "j",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "y",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "skill": "e_letters",
+   "prompt": {
+    "mr": "यांपैकी ‘d’ कोणते?",
+    "en": "Which one is d?"
+   },
+   "answer": "c",
+   "options": [
+    {
+     "id": "a",
+     "text": "b",
+     "misconception": "b_d"
+    },
+    {
+     "id": "b",
+     "text": "p",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "d",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "q",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "skill": "e_sounds",
+   "prompt": {
+    "mr": "🐶 या चित्राचे इंग्रजी नाव कोणत्या अक्षराने सुरू होते?",
+    "en": "Which letter does 🐶 start with?"
+   },
+   "answer": "b",
+   "options": [
+    {
+     "id": "a",
+     "text": "B",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "D",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "P",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "G",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "skill": "e_sounds",
+   "prompt": {
+    "mr": "⚽ या चित्राचे इंग्रजी नाव कोणत्या अक्षराने सुरू होते?",
+    "en": "Which letter does ⚽ start with?"
+   },
+   "answer": "a",
+   "options": [
+    {
+     "id": "a",
+     "text": "B",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "D",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "P",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "M",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "skill": "e_sounds",
+   "prompt": {
+    "mr": "🐱 या चित्राचे इंग्रजी नाव कोणत्या अक्षराने सुरू होते?",
+    "en": "Which letter does 🐱 start with?"
+   },
+   "answer": "c",
+   "options": [
+    {
+     "id": "a",
+     "text": "K",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "S",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "C",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "T",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "skill": "e_sounds",
+   "prompt": {
+    "mr": "🌞 या चित्राचे इंग्रजी नाव कोणत्या अक्षराने सुरू होते?",
+    "en": "Which letter does 🌞 start with?"
+   },
+   "answer": "a",
+   "options": [
+    {
+     "id": "a",
+     "text": "S",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "Z",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "C",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "M",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "skill": "e_words",
+   "prompt": {
+    "mr": "🐶 साठी योग्य शब्द निवडा.",
+    "en": "Pick the word for 🐶"
+   },
+   "answer": "b",
+   "options": [
+    {
+     "id": "a",
+     "text": "bog",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "dog",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "dig",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "pot",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "skill": "e_words",
+   "prompt": {
+    "mr": "🐱 साठी योग्य शब्द निवडा.",
+    "en": "Pick the word for 🐱"
+   },
+   "answer": "a",
+   "options": [
+    {
+     "id": "a",
+     "text": "cat",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "cut",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "cot",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "kit",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "skill": "e_words",
+   "prompt": {
+    "mr": "🌞 साठी योग्य शब्द निवडा.",
+    "en": "Pick the word for 🌞"
+   },
+   "answer": "c",
+   "options": [
+    {
+     "id": "a",
+     "text": "son",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "sat",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "sun",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "run",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "skill": "e_words",
+   "prompt": {
+    "mr": "🐄 साठी योग्य शब्द निवडा.",
+    "en": "Pick the word for 🐄"
+   },
+   "answer": "a",
+   "options": [
+    {
+     "id": "a",
+     "text": "cow",
+     "misconception": null
+    },
+    {
+     "id": "b",
+     "text": "cap",
+     "misconception": null
+    },
+    {
+     "id": "c",
+     "text": "car",
+     "misconception": null
+    },
+    {
+     "id": "d",
+     "text": "cup",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "hints": {
+  "e_letters": "अक्षराचे पोट कोणत्या बाजूला आहे ते पाहा.",
+  "e_sounds": "चित्राचे नाव मोठ्याने म्हण आणि पहिला आवाज ऐक.",
+  "e_words": "प्रत्येक अक्षराचा आवाज काढून शब्द जोड."
+ }
+}

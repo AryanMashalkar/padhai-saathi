@@ -1,0 +1,3082 @@
+[
+  {
+    "id": "m_count_100_p1",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "‘एकोणतीस’ ही संख्या अंकांत कशी लिहितात?",
+      "en": "Write 'एकोणतीस' (29) in digits."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "९२",
+        "misconception": "digits_swapped",
+        "expression": "9 * 10 + 2"
+      },
+      {
+        "id": "b",
+        "text": "३१"
+      },
+      {
+        "id": "c",
+        "text": "२९"
+      },
+      {
+        "id": "d",
+        "text": "३९",
+        "misconception": "ekon",
+        "expression": "30 + 9"
+      }
+    ],
+    "answer": "c",
+    "expression": "30 - 1"
+  },
+  {
+    "id": "m_count_100_p2",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "‘पंचेचाळीस’ ही संख्या अंकांत कशी लिहितात?",
+      "en": "Write 'panchechalis' (45) in digits."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "४५"
+      },
+      {
+        "id": "b",
+        "text": "५४",
+        "misconception": "digits_swapped",
+        "expression": "5 * 10 + 4"
+      },
+      {
+        "id": "c",
+        "text": "४०५",
+        "misconception": "writes_as_heard",
+        "expression": "40 * 10 + 5"
+      },
+      {
+        "id": "d",
+        "text": "३५"
+      }
+    ],
+    "answer": "a",
+    "expression": "40 + 5"
+  },
+  {
+    "id": "m_count_100_p3",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "३९ नंतर लगेच कोणती संख्या येते?",
+      "en": "Which number comes just after 39?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "४९"
+      },
+      {
+        "id": "b",
+        "text": "४०"
+      },
+      {
+        "id": "c",
+        "text": "३०",
+        "misconception": "decade_crossing",
+        "expression": "39 - 9"
+      },
+      {
+        "id": "d",
+        "text": "३८",
+        "misconception": "before_after",
+        "expression": "39 - 1"
+      }
+    ],
+    "answer": "b",
+    "expression": "39 + 1"
+  },
+  {
+    "id": "m_count_100_p4",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "‘एकोणपन्नास’ ही संख्या अंकांत कशी लिहितात?",
+      "en": "Write 'एकोणपन्नास' (49) in digits."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "५१"
+      },
+      {
+        "id": "b",
+        "text": "५९",
+        "misconception": "ekon",
+        "expression": "50 + 9"
+      },
+      {
+        "id": "c",
+        "text": "९४",
+        "misconception": "digits_swapped",
+        "expression": "9 * 10 + 4"
+      },
+      {
+        "id": "d",
+        "text": "४९"
+      }
+    ],
+    "answer": "d",
+    "expression": "50 - 1"
+  },
+  {
+    "id": "m_count_100_p5",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "६० च्या लगेच आधी कोणती संख्या येते?",
+      "en": "Which number comes just before 60?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६१",
+        "misconception": "before_after",
+        "expression": "60 + 1"
+      },
+      {
+        "id": "b",
+        "text": "६९",
+        "misconception": "decade_crossing",
+        "expression": "60 + 9"
+      },
+      {
+        "id": "c",
+        "text": "५०"
+      },
+      {
+        "id": "d",
+        "text": "५९"
+      }
+    ],
+    "answer": "d",
+    "expression": "60 - 1"
+  },
+  {
+    "id": "m_count_100_p6",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "‘एकोणचाळीस’ ही संख्या अंकांत कशी लिहितात?",
+      "en": "Write 'एकोणचाळीस' (39) in digits."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "४९",
+        "misconception": "ekon",
+        "expression": "40 + 9"
+      },
+      {
+        "id": "b",
+        "text": "४१"
+      },
+      {
+        "id": "c",
+        "text": "३९"
+      },
+      {
+        "id": "d",
+        "text": "९३",
+        "misconception": "digits_swapped",
+        "expression": "9 * 10 + 3"
+      }
+    ],
+    "answer": "c",
+    "expression": "40 - 1"
+  },
+  {
+    "id": "m_count_100_p7",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "६९ नंतर लगेच कोणती संख्या येते?",
+      "en": "Which number comes just after 69?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "७०"
+      },
+      {
+        "id": "b",
+        "text": "६८",
+        "misconception": "before_after",
+        "expression": "69 - 1"
+      },
+      {
+        "id": "c",
+        "text": "७९"
+      },
+      {
+        "id": "d",
+        "text": "६०",
+        "misconception": "decade_crossing",
+        "expression": "69 - 9"
+      }
+    ],
+    "answer": "a",
+    "expression": "69 + 1"
+  },
+  {
+    "id": "m_count_100_p8",
+    "skill": "m_count_100",
+    "prompt": {
+      "mr": "‘त्रेसष्ट’ ही संख्या अंकांत कशी लिहितात?",
+      "en": "Write 'त्रेसष्ट' (63) in digits."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६०३",
+        "misconception": "writes_as_heard",
+        "expression": "60 * 10 + 3"
+      },
+      {
+        "id": "b",
+        "text": "६३"
+      },
+      {
+        "id": "c",
+        "text": "३६",
+        "misconception": "digits_swapped",
+        "expression": "3 * 10 + 6"
+      },
+      {
+        "id": "d",
+        "text": "७३"
+      }
+    ],
+    "answer": "b",
+    "expression": "60 + 3"
+  },
+  {
+    "id": "m_place_value_p1",
+    "skill": "m_place_value",
+    "prompt": {
+      "mr": "५ दशक आणि १२ एकक मिळून कोणती संख्या होते?",
+      "en": "What number do 5 tens and 12 ones make?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१७",
+        "misconception": "face_value",
+        "expression": "5 + 12"
+      },
+      {
+        "id": "b",
+        "text": "६२"
+      },
+      {
+        "id": "c",
+        "text": "५१२",
+        "misconception": "no_regroup",
+        "expression": "5 * 100 + 12"
+      },
+      {
+        "id": "d",
+        "text": "५२",
+        "misconception": "forgets_carry",
+        "expression": "5 * 10 + 12 - 10"
+      }
+    ],
+    "answer": "b",
+    "expression": "5 * 10 + 12"
+  },
+  {
+    "id": "m_place_value_p2",
+    "skill": "m_place_value",
+    "prompt": {
+      "mr": "३ दशक आणि ६ एकक म्हणजे कोणती संख्या?",
+      "en": "What number is 3 tens and 6 ones?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६३",
+        "misconception": "digits_swapped",
+        "expression": "6 * 10 + 3"
+      },
+      {
+        "id": "b",
+        "text": "३०६",
+        "misconception": "writes_as_heard",
+        "expression": "30 * 10 + 6"
+      },
+      {
+        "id": "c",
+        "text": "९",
+        "misconception": "face_value",
+        "expression": "3 + 6"
+      },
+      {
+        "id": "d",
+        "text": "३६"
+      }
+    ],
+    "answer": "d",
+    "expression": "3 * 10 + 6"
+  },
+  {
+    "id": "m_place_value_p3",
+    "skill": "m_place_value",
+    "prompt": {
+      "mr": "२ दशक आणि १५ एकक मिळून कोणती संख्या होते?",
+      "en": "What number do 2 tens and 15 ones make?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२१५",
+        "misconception": "no_regroup",
+        "expression": "2 * 100 + 15"
+      },
+      {
+        "id": "b",
+        "text": "२५",
+        "misconception": "forgets_carry",
+        "expression": "2 * 10 + 15 - 10"
+      },
+      {
+        "id": "c",
+        "text": "३५"
+      },
+      {
+        "id": "d",
+        "text": "१७",
+        "misconception": "face_value",
+        "expression": "2 + 15"
+      }
+    ],
+    "answer": "c",
+    "expression": "2 * 10 + 15"
+  },
+  {
+    "id": "m_place_value_p6",
+    "skill": "m_place_value",
+    "prompt": {
+      "mr": "५७ मध्ये ५ या अंकाची स्थानिक किंमत किती?",
+      "en": "What is the place value of 5 in 57?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "५०"
+      },
+      {
+        "id": "b",
+        "text": "५",
+        "misconception": "face_value",
+        "expression": "5"
+      },
+      {
+        "id": "c",
+        "text": "५७"
+      },
+      {
+        "id": "d",
+        "text": "५००"
+      }
+    ],
+    "answer": "a",
+    "expression": "5 * 10"
+  },
+  {
+    "id": "m_place_value_p5",
+    "skill": "m_place_value",
+    "prompt": {
+      "mr": "८४ मध्ये किती दशक आहेत?",
+      "en": "How many tens are in 84?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१२"
+      },
+      {
+        "id": "b",
+        "text": "४",
+        "misconception": "digits_swapped",
+        "expression": "84 % 10"
+      },
+      {
+        "id": "c",
+        "text": "८०"
+      },
+      {
+        "id": "d",
+        "text": "८"
+      }
+    ],
+    "answer": "d",
+    "expression": "84 // 10"
+  },
+  {
+    "id": "m_compare_p1",
+    "skill": "m_compare",
+    "prompt": {
+      "mr": "सर्वांत मोठी संख्या कोणती?",
+      "en": "Which number is the largest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२७",
+        "misconception": "big_small_mixed",
+        "expression": "min(61, 38, 45, 27)"
+      },
+      {
+        "id": "b",
+        "text": "६१"
+      },
+      {
+        "id": "c",
+        "text": "४५"
+      },
+      {
+        "id": "d",
+        "text": "३८",
+        "misconception": "compares_ones",
+        "expression": "38"
+      }
+    ],
+    "answer": "b",
+    "expression": "max(61, 38, 45, 27)"
+  },
+  {
+    "id": "m_compare_p2",
+    "skill": "m_compare",
+    "prompt": {
+      "mr": "सर्वांत लहान संख्या कोणती?",
+      "en": "Which number is the smallest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१९"
+      },
+      {
+        "id": "b",
+        "text": "७२",
+        "misconception": "big_small_mixed",
+        "expression": "max(19, 40, 35, 72)"
+      },
+      {
+        "id": "c",
+        "text": "४०",
+        "misconception": "compares_ones",
+        "expression": "40"
+      },
+      {
+        "id": "d",
+        "text": "३५"
+      }
+    ],
+    "answer": "a",
+    "expression": "min(19, 40, 35, 72)"
+  },
+  {
+    "id": "m_compare_p3",
+    "skill": "m_compare",
+    "prompt": {
+      "mr": "सर्वांत मोठी संख्या कोणती?",
+      "en": "Which number is the largest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "९८",
+        "misconception": "compares_first_digit",
+        "expression": "98"
+      },
+      {
+        "id": "b",
+        "text": "८९"
+      },
+      {
+        "id": "c",
+        "text": "१०९"
+      },
+      {
+        "id": "d",
+        "text": "७६",
+        "misconception": "big_small_mixed",
+        "expression": "min(109, 98, 89, 76)"
+      }
+    ],
+    "answer": "c",
+    "expression": "max(109, 98, 89, 76)"
+  },
+  {
+    "id": "m_compare_p4",
+    "skill": "m_compare",
+    "prompt": {
+      "mr": "सर्वांत मोठी संख्या कोणती?",
+      "en": "Which number is the largest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२३०"
+      },
+      {
+        "id": "b",
+        "text": "२९९",
+        "misconception": "compares_ones",
+        "expression": "299"
+      },
+      {
+        "id": "c",
+        "text": "२०३",
+        "misconception": "big_small_mixed",
+        "expression": "min(320, 299, 230, 203)"
+      },
+      {
+        "id": "d",
+        "text": "३२०"
+      }
+    ],
+    "answer": "d",
+    "expression": "max(320, 299, 230, 203)"
+  },
+  {
+    "id": "m_compare_p7",
+    "skill": "m_compare",
+    "prompt": {
+      "mr": "सर्वांत लहान संख्या कोणती?",
+      "en": "Which number is the smallest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६२"
+      },
+      {
+        "id": "b",
+        "text": "८५"
+      },
+      {
+        "id": "c",
+        "text": "३४७",
+        "misconception": "big_small_mixed",
+        "expression": "max(62, 85, 347, 138)"
+      },
+      {
+        "id": "d",
+        "text": "१३८",
+        "misconception": "compares_first_digit",
+        "expression": "138"
+      }
+    ],
+    "answer": "a",
+    "expression": "min(62, 85, 347, 138)"
+  },
+  {
+    "id": "m_compare_p8",
+    "skill": "m_compare",
+    "prompt": {
+      "mr": "सर्वांत मोठी संख्या कोणती?",
+      "en": "Which number is the largest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "८६"
+      },
+      {
+        "id": "b",
+        "text": "१०८"
+      },
+      {
+        "id": "c",
+        "text": "९७",
+        "misconception": "compares_first_digit",
+        "expression": "97"
+      },
+      {
+        "id": "d",
+        "text": "६४",
+        "misconception": "big_small_mixed",
+        "expression": "min(108, 97, 86, 64)"
+      }
+    ],
+    "answer": "b",
+    "expression": "max(108, 97, 86, 64)"
+  },
+  {
+    "id": "m_add_no_carry_p1",
+    "skill": "m_add_no_carry",
+    "prompt": {
+      "mr": "३२ + ४५ = ?",
+      "en": "32 + 45 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३७",
+        "misconception": "ones_only",
+        "expression": "32 + 5"
+      },
+      {
+        "id": "b",
+        "text": "१३",
+        "misconception": "wrong_sign",
+        "expression": "45 - 32"
+      },
+      {
+        "id": "c",
+        "text": "१४",
+        "misconception": "face_value",
+        "expression": "3 + 2 + 4 + 5"
+      },
+      {
+        "id": "d",
+        "text": "७७"
+      }
+    ],
+    "answer": "d",
+    "expression": "32 + 45"
+  },
+  {
+    "id": "m_add_no_carry_p2",
+    "skill": "m_add_no_carry",
+    "prompt": {
+      "mr": "५२ + ६ = ?",
+      "en": "52 + 6 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "५८"
+      },
+      {
+        "id": "b",
+        "text": "११२",
+        "misconception": "misaligned",
+        "expression": "52 + 60"
+      },
+      {
+        "id": "c",
+        "text": "४६",
+        "misconception": "wrong_sign",
+        "expression": "52 - 6"
+      },
+      {
+        "id": "d",
+        "text": "१३",
+        "misconception": "face_value",
+        "expression": "5 + 2 + 6"
+      }
+    ],
+    "answer": "a",
+    "expression": "52 + 6"
+  },
+  {
+    "id": "m_add_no_carry_p3",
+    "skill": "m_add_no_carry",
+    "prompt": {
+      "mr": "५० + २४ = ?",
+      "en": "50 + 24 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२६",
+        "misconception": "wrong_sign",
+        "expression": "50 - 24"
+      },
+      {
+        "id": "b",
+        "text": "११",
+        "misconception": "face_value",
+        "expression": "5 + 0 + 2 + 4"
+      },
+      {
+        "id": "c",
+        "text": "७४"
+      },
+      {
+        "id": "d",
+        "text": "५४",
+        "misconception": "ones_only",
+        "expression": "50 + 4"
+      }
+    ],
+    "answer": "c",
+    "expression": "50 + 24"
+  },
+  {
+    "id": "m_add_no_carry_p4",
+    "skill": "m_add_no_carry",
+    "prompt": {
+      "mr": "१२३ + ४५ = ?",
+      "en": "123 + 45 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१५",
+        "misconception": "face_value",
+        "expression": "1 + 2 + 3 + 4 + 5"
+      },
+      {
+        "id": "b",
+        "text": "१६८"
+      },
+      {
+        "id": "c",
+        "text": "५७३",
+        "misconception": "misaligned",
+        "expression": "123 + 450"
+      },
+      {
+        "id": "d",
+        "text": "७८",
+        "misconception": "wrong_sign",
+        "expression": "123 - 45"
+      }
+    ],
+    "answer": "b",
+    "expression": "123 + 45"
+  },
+  {
+    "id": "m_add_no_carry_p5",
+    "skill": "m_add_no_carry",
+    "prompt": {
+      "mr": "३ + ६४ = ?",
+      "en": "3 + 64 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१३",
+        "misconception": "face_value",
+        "expression": "3 + 6 + 4"
+      },
+      {
+        "id": "b",
+        "text": "६१",
+        "misconception": "wrong_sign",
+        "expression": "64 - 3"
+      },
+      {
+        "id": "c",
+        "text": "६७"
+      },
+      {
+        "id": "d",
+        "text": "९४",
+        "misconception": "misaligned",
+        "expression": "30 + 64"
+      }
+    ],
+    "answer": "c",
+    "expression": "3 + 64"
+  },
+  {
+    "id": "m_sub_no_borrow_p1",
+    "skill": "m_sub_no_borrow",
+    "prompt": {
+      "mr": "७८ − ३५ = ?",
+      "en": "78 − 35 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३३"
+      },
+      {
+        "id": "b",
+        "text": "४३"
+      },
+      {
+        "id": "c",
+        "text": "७३",
+        "misconception": "ones_only",
+        "expression": "78 - 5"
+      },
+      {
+        "id": "d",
+        "text": "११३",
+        "misconception": "wrong_sign_sub",
+        "expression": "78 + 35"
+      }
+    ],
+    "answer": "b",
+    "expression": "78 - 35"
+  },
+  {
+    "id": "m_sub_no_borrow_p2",
+    "skill": "m_sub_no_borrow",
+    "prompt": {
+      "mr": "५९ − ४ = ?",
+      "en": "59 − 4 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१९",
+        "misconception": "misaligned",
+        "expression": "59 - 40"
+      },
+      {
+        "id": "b",
+        "text": "६३",
+        "misconception": "wrong_sign_sub",
+        "expression": "59 + 4"
+      },
+      {
+        "id": "c",
+        "text": "५५"
+      },
+      {
+        "id": "d",
+        "text": "५४"
+      }
+    ],
+    "answer": "c",
+    "expression": "59 - 4"
+  },
+  {
+    "id": "m_sub_no_borrow_p3",
+    "skill": "m_sub_no_borrow",
+    "prompt": {
+      "mr": "८६ − २० = ?",
+      "en": "86 − 20 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६०",
+        "misconception": "minus_zero",
+        "expression": "(8 - 2) * 10"
+      },
+      {
+        "id": "b",
+        "text": "८४",
+        "misconception": "face_value",
+        "expression": "86 - 2"
+      },
+      {
+        "id": "c",
+        "text": "१०६",
+        "misconception": "wrong_sign_sub",
+        "expression": "86 + 20"
+      },
+      {
+        "id": "d",
+        "text": "६६"
+      }
+    ],
+    "answer": "d",
+    "expression": "86 - 20"
+  },
+  {
+    "id": "m_sub_no_borrow_p4",
+    "skill": "m_sub_no_borrow",
+    "prompt": {
+      "mr": "६७ − ४२ = ?",
+      "en": "67 − 42 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२५"
+      },
+      {
+        "id": "b",
+        "text": "६५",
+        "misconception": "ones_only",
+        "expression": "67 - 2"
+      },
+      {
+        "id": "c",
+        "text": "२४"
+      },
+      {
+        "id": "d",
+        "text": "१०९",
+        "misconception": "wrong_sign_sub",
+        "expression": "67 + 42"
+      }
+    ],
+    "answer": "a",
+    "expression": "67 - 42"
+  },
+  {
+    "id": "m_sub_no_borrow_p5",
+    "skill": "m_sub_no_borrow",
+    "prompt": {
+      "mr": "१४८ − ३६ = ?",
+      "en": "148 − 36 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१८४",
+        "misconception": "wrong_sign_sub",
+        "expression": "148 + 36"
+      },
+      {
+        "id": "b",
+        "text": "१४२",
+        "misconception": "ones_only",
+        "expression": "148 - 6"
+      },
+      {
+        "id": "c",
+        "text": "१०२"
+      },
+      {
+        "id": "d",
+        "text": "११२"
+      }
+    ],
+    "answer": "d",
+    "expression": "148 - 36"
+  },
+  {
+    "id": "m_sub_no_borrow_p6",
+    "skill": "m_sub_no_borrow",
+    "prompt": {
+      "mr": "९५ − ३० = ?",
+      "en": "95 − 30 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१२५",
+        "misconception": "wrong_sign_sub",
+        "expression": "95 + 30"
+      },
+      {
+        "id": "b",
+        "text": "६०",
+        "misconception": "minus_zero",
+        "expression": "(9 - 3) * 10"
+      },
+      {
+        "id": "c",
+        "text": "६५"
+      },
+      {
+        "id": "d",
+        "text": "९२",
+        "misconception": "face_value",
+        "expression": "95 - 3"
+      }
+    ],
+    "answer": "c",
+    "expression": "95 - 30"
+  },
+  {
+    "id": "m_add_carry_p1",
+    "skill": "m_add_carry",
+    "prompt": {
+      "mr": "४७ + ३८ = ?",
+      "en": "47 + 38 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "८५"
+      },
+      {
+        "id": "b",
+        "text": "७१५",
+        "misconception": "no_regroup",
+        "expression": "(4 + 3) * 100 + (7 + 8)"
+      },
+      {
+        "id": "c",
+        "text": "२२",
+        "misconception": "face_value",
+        "expression": "4 + 7 + 3 + 8"
+      },
+      {
+        "id": "d",
+        "text": "७५",
+        "misconception": "forgets_carry",
+        "expression": "47 + 38 - 10"
+      }
+    ],
+    "answer": "a",
+    "expression": "47 + 38"
+  },
+  {
+    "id": "m_add_carry_p2",
+    "skill": "m_add_carry",
+    "prompt": {
+      "mr": "२६ + ५७ = ?",
+      "en": "26 + 57 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "७३",
+        "misconception": "forgets_carry",
+        "expression": "26 + 57 - 10"
+      },
+      {
+        "id": "b",
+        "text": "८३"
+      },
+      {
+        "id": "c",
+        "text": "२०",
+        "misconception": "face_value",
+        "expression": "2 + 6 + 5 + 7"
+      },
+      {
+        "id": "d",
+        "text": "७१३",
+        "misconception": "no_regroup",
+        "expression": "(2 + 5) * 100 + (6 + 7)"
+      }
+    ],
+    "answer": "b",
+    "expression": "26 + 57"
+  },
+  {
+    "id": "m_add_carry_p3",
+    "skill": "m_add_carry",
+    "prompt": {
+      "mr": "६५ + १९ = ?",
+      "en": "65 + 19 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२१",
+        "misconception": "face_value",
+        "expression": "6 + 5 + 1 + 9"
+      },
+      {
+        "id": "b",
+        "text": "७४",
+        "misconception": "forgets_carry",
+        "expression": "65 + 19 - 10"
+      },
+      {
+        "id": "c",
+        "text": "८४"
+      },
+      {
+        "id": "d",
+        "text": "७१४",
+        "misconception": "no_regroup",
+        "expression": "(6 + 1) * 100 + (5 + 9)"
+      }
+    ],
+    "answer": "c",
+    "expression": "65 + 19"
+  },
+  {
+    "id": "m_add_carry_p4",
+    "skill": "m_add_carry",
+    "prompt": {
+      "mr": "८ + ४७ = ?",
+      "en": "8 + 47 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१२७",
+        "misconception": "misaligned",
+        "expression": "80 + 47"
+      },
+      {
+        "id": "b",
+        "text": "४१५",
+        "misconception": "no_regroup",
+        "expression": "4 * 100 + (8 + 7)"
+      },
+      {
+        "id": "c",
+        "text": "४५",
+        "misconception": "forgets_carry",
+        "expression": "8 + 47 - 10"
+      },
+      {
+        "id": "d",
+        "text": "५५"
+      }
+    ],
+    "answer": "d",
+    "expression": "8 + 47"
+  },
+  {
+    "id": "m_add_carry_p5",
+    "skill": "m_add_carry",
+    "prompt": {
+      "mr": "७६ + ५८ = ?",
+      "en": "76 + 58 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१३४"
+      },
+      {
+        "id": "b",
+        "text": "१२४",
+        "misconception": "forgets_carry",
+        "expression": "76 + 58 - 10"
+      },
+      {
+        "id": "c",
+        "text": "१२१४",
+        "misconception": "no_regroup",
+        "expression": "(7 + 5) * 100 + (6 + 8)"
+      },
+      {
+        "id": "d",
+        "text": "३४"
+      }
+    ],
+    "answer": "a",
+    "expression": "76 + 58"
+  },
+  {
+    "id": "m_sub_borrow_p1",
+    "skill": "m_sub_borrow",
+    "prompt": {
+      "mr": "५२ − २८ = ?",
+      "en": "52 − 28 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३६",
+        "misconception": "small_from_large",
+        "expression": "(5 - 2) * 10 + (8 - 2)"
+      },
+      {
+        "id": "b",
+        "text": "८०",
+        "misconception": "wrong_sign_sub",
+        "expression": "52 + 28"
+      },
+      {
+        "id": "c",
+        "text": "२४"
+      },
+      {
+        "id": "d",
+        "text": "३४",
+        "misconception": "forgets_reduce",
+        "expression": "52 - 28 + 10"
+      }
+    ],
+    "answer": "c",
+    "expression": "52 - 28"
+  },
+  {
+    "id": "m_sub_borrow_p2",
+    "skill": "m_sub_borrow",
+    "prompt": {
+      "mr": "६३ − २७ = ?",
+      "en": "63 − 27 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३६"
+      },
+      {
+        "id": "b",
+        "text": "४६",
+        "misconception": "forgets_reduce",
+        "expression": "63 - 27 + 10"
+      },
+      {
+        "id": "c",
+        "text": "९०",
+        "misconception": "wrong_sign_sub",
+        "expression": "63 + 27"
+      },
+      {
+        "id": "d",
+        "text": "४४",
+        "misconception": "small_from_large",
+        "expression": "(6 - 2) * 10 + (7 - 3)"
+      }
+    ],
+    "answer": "a",
+    "expression": "63 - 27"
+  },
+  {
+    "id": "m_sub_borrow_p3",
+    "skill": "m_sub_borrow",
+    "prompt": {
+      "mr": "८१ − ४३ = ?",
+      "en": "81 − 43 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "४८",
+        "misconception": "forgets_reduce",
+        "expression": "81 - 43 + 10"
+      },
+      {
+        "id": "b",
+        "text": "४२",
+        "misconception": "small_from_large",
+        "expression": "(8 - 4) * 10 + (3 - 1)"
+      },
+      {
+        "id": "c",
+        "text": "१२४",
+        "misconception": "wrong_sign_sub",
+        "expression": "81 + 43"
+      },
+      {
+        "id": "d",
+        "text": "३८"
+      }
+    ],
+    "answer": "d",
+    "expression": "81 - 43"
+  },
+  {
+    "id": "m_sub_borrow_p4",
+    "skill": "m_sub_borrow",
+    "prompt": {
+      "mr": "७० − ३४ = ?",
+      "en": "70 − 34 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "४४",
+        "misconception": "small_from_large",
+        "expression": "(7 - 3) * 10 + (4 - 0)"
+      },
+      {
+        "id": "b",
+        "text": "३६"
+      },
+      {
+        "id": "c",
+        "text": "४६",
+        "misconception": "forgets_reduce",
+        "expression": "70 - 34 + 10"
+      },
+      {
+        "id": "d",
+        "text": "४०",
+        "misconception": "minus_zero",
+        "expression": "(7 - 3) * 10"
+      }
+    ],
+    "answer": "b",
+    "expression": "70 - 34"
+  },
+  {
+    "id": "m_sub_borrow_p5",
+    "skill": "m_sub_borrow",
+    "prompt": {
+      "mr": "४५ − १८ = ?",
+      "en": "45 − 18 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६३",
+        "misconception": "wrong_sign_sub",
+        "expression": "45 + 18"
+      },
+      {
+        "id": "b",
+        "text": "२७"
+      },
+      {
+        "id": "c",
+        "text": "३३",
+        "misconception": "small_from_large",
+        "expression": "(4 - 1) * 10 + (8 - 5)"
+      },
+      {
+        "id": "d",
+        "text": "३७",
+        "misconception": "forgets_reduce",
+        "expression": "45 - 18 + 10"
+      }
+    ],
+    "answer": "b",
+    "expression": "45 - 18"
+  },
+  {
+    "id": "m_mul_groups_p1",
+    "skill": "m_mul_groups",
+    "prompt": {
+      "mr": "४ ताटल्या आहेत. प्रत्येक ताटलीत ३ लाडू आहेत. एकूण किती लाडू?",
+      "en": "There are 4 plates with 3 laddoos on each. How many laddoos in all?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "७",
+        "misconception": "times_as_plus",
+        "expression": "4 + 3"
+      },
+      {
+        "id": "b",
+        "text": "९",
+        "misconception": "group_missed",
+        "expression": "4 * 3 - 3"
+      },
+      {
+        "id": "c",
+        "text": "१६"
+      },
+      {
+        "id": "d",
+        "text": "१२"
+      }
+    ],
+    "answer": "d",
+    "expression": "4 * 3"
+  },
+  {
+    "id": "m_mul_groups_p2",
+    "skill": "m_mul_groups",
+    "prompt": {
+      "mr": "६ × ५ = ?",
+      "en": "6 × 5 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३६"
+      },
+      {
+        "id": "b",
+        "text": "३०"
+      },
+      {
+        "id": "c",
+        "text": "२५",
+        "misconception": "group_missed",
+        "expression": "6 * 5 - 5"
+      },
+      {
+        "id": "d",
+        "text": "११",
+        "misconception": "times_as_plus",
+        "expression": "6 + 5"
+      }
+    ],
+    "answer": "b",
+    "expression": "6 * 5"
+  },
+  {
+    "id": "m_mul_groups_p3",
+    "skill": "m_mul_groups",
+    "prompt": {
+      "mr": "५ + ५ + ५ म्हणजे ५ चे किती गट?",
+      "en": "5 + 5 + 5 is how many groups of 5?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३"
+      },
+      {
+        "id": "b",
+        "text": "५"
+      },
+      {
+        "id": "c",
+        "text": "१५"
+      },
+      {
+        "id": "d",
+        "text": "२",
+        "misconception": "group_missed",
+        "expression": "(5 + 5 + 5) // 5 - 1"
+      }
+    ],
+    "answer": "a",
+    "expression": "(5 + 5 + 5) // 5"
+  },
+  {
+    "id": "m_mul_groups_p4",
+    "skill": "m_mul_groups",
+    "prompt": {
+      "mr": "७ × ४ = ?",
+      "en": "7 × 4 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२४",
+        "misconception": "group_missed",
+        "expression": "7 * 4 - 4"
+      },
+      {
+        "id": "b",
+        "text": "११",
+        "misconception": "times_as_plus",
+        "expression": "7 + 4"
+      },
+      {
+        "id": "c",
+        "text": "२८"
+      },
+      {
+        "id": "d",
+        "text": "३२"
+      }
+    ],
+    "answer": "c",
+    "expression": "7 * 4"
+  },
+  {
+    "id": "m_mul_groups_p5",
+    "skill": "m_mul_groups",
+    "prompt": {
+      "mr": "८ × ० = ?",
+      "en": "8 × 0 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१"
+      },
+      {
+        "id": "b",
+        "text": "८०"
+      },
+      {
+        "id": "c",
+        "text": "८",
+        "misconception": "times_as_plus",
+        "expression": "8 + 0"
+      },
+      {
+        "id": "d",
+        "text": "०"
+      }
+    ],
+    "answer": "d",
+    "expression": "8 * 0"
+  },
+  {
+    "id": "m_division_p1",
+    "skill": "m_division",
+    "prompt": {
+      "mr": "१२ लाडू ३ मुलांना समान वाटले. प्रत्येकाला किती लाडू मिळाले?",
+      "en": "12 laddoos are shared equally by 3 children. How many does each get?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३",
+        "misconception": "group_missed",
+        "expression": "12 / 3 - 1"
+      },
+      {
+        "id": "b",
+        "text": "९",
+        "misconception": "divide_as_minus",
+        "expression": "12 - 3"
+      },
+      {
+        "id": "c",
+        "text": "४"
+      },
+      {
+        "id": "d",
+        "text": "३६",
+        "misconception": "divide_as_times",
+        "expression": "12 * 3"
+      }
+    ],
+    "answer": "c",
+    "expression": "12 / 3"
+  },
+  {
+    "id": "m_division_p2",
+    "skill": "m_division",
+    "prompt": {
+      "mr": "२० ÷ ५ = ?",
+      "en": "20 ÷ 5 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१५",
+        "misconception": "divide_as_minus",
+        "expression": "20 - 5"
+      },
+      {
+        "id": "b",
+        "text": "३",
+        "misconception": "group_missed",
+        "expression": "20 / 5 - 1"
+      },
+      {
+        "id": "c",
+        "text": "१००",
+        "misconception": "divide_as_times",
+        "expression": "20 * 5"
+      },
+      {
+        "id": "d",
+        "text": "४"
+      }
+    ],
+    "answer": "d",
+    "expression": "20 / 5"
+  },
+  {
+    "id": "m_division_p3",
+    "skill": "m_division",
+    "prompt": {
+      "mr": "१८ ÷ ३ = ?",
+      "en": "18 ÷ 3 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६"
+      },
+      {
+        "id": "b",
+        "text": "५४",
+        "misconception": "divide_as_times",
+        "expression": "18 * 3"
+      },
+      {
+        "id": "c",
+        "text": "५",
+        "misconception": "group_missed",
+        "expression": "18 / 3 - 1"
+      },
+      {
+        "id": "d",
+        "text": "१५",
+        "misconception": "divide_as_minus",
+        "expression": "18 - 3"
+      }
+    ],
+    "answer": "a",
+    "expression": "18 / 3"
+  },
+  {
+    "id": "m_division_p8",
+    "skill": "m_division",
+    "prompt": {
+      "mr": "२१ पेन्सिली आहेत. एका डब्यात ५ पेन्सिली मावतात. किती डबे पूर्ण भरतील?",
+      "en": "There are 21 pencils and a box holds 5. How many boxes will be full?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१",
+        "misconception": "gives_remainder",
+        "expression": "21 % 5"
+      },
+      {
+        "id": "b",
+        "text": "४"
+      },
+      {
+        "id": "c",
+        "text": "१६",
+        "misconception": "divide_as_minus",
+        "expression": "21 - 5"
+      },
+      {
+        "id": "d",
+        "text": "५"
+      }
+    ],
+    "answer": "b",
+    "expression": "21 // 5"
+  },
+  {
+    "id": "m_division_p5",
+    "skill": "m_division",
+    "prompt": {
+      "mr": "२८ ÷ ४ = ?",
+      "en": "28 ÷ 4 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "११२",
+        "misconception": "divide_as_times",
+        "expression": "28 * 4"
+      },
+      {
+        "id": "b",
+        "text": "७"
+      },
+      {
+        "id": "c",
+        "text": "२४",
+        "misconception": "divide_as_minus",
+        "expression": "28 - 4"
+      },
+      {
+        "id": "d",
+        "text": "६",
+        "misconception": "group_missed",
+        "expression": "28 / 4 - 1"
+      }
+    ],
+    "answer": "b",
+    "expression": "28 / 4"
+  },
+  {
+    "id": "m_division_p6",
+    "skill": "m_division",
+    "prompt": {
+      "mr": "२२ फुले आहेत. एका हारात ४ फुले लागतात. किती हार पूर्ण होतील?",
+      "en": "There are 22 flowers and one garland needs 4. How many garlands can be finished?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "५"
+      },
+      {
+        "id": "b",
+        "text": "४",
+        "misconception": "group_missed",
+        "expression": "22 // 4 - 1"
+      },
+      {
+        "id": "c",
+        "text": "२",
+        "misconception": "gives_remainder",
+        "expression": "22 % 4"
+      },
+      {
+        "id": "d",
+        "text": "१८",
+        "misconception": "divide_as_minus",
+        "expression": "22 - 4"
+      }
+    ],
+    "answer": "a",
+    "expression": "22 // 4"
+  },
+  {
+    "id": "m_division_p7",
+    "skill": "m_division",
+    "prompt": {
+      "mr": "१९ मुले आहेत. एका बाकावर ३ मुले बसतात. किती बाक पूर्ण भरतील?",
+      "en": "There are 19 children and a bench seats 3. How many benches will be full?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "५",
+        "misconception": "group_missed",
+        "expression": "19 // 3 - 1"
+      },
+      {
+        "id": "b",
+        "text": "१६",
+        "misconception": "divide_as_minus",
+        "expression": "19 - 3"
+      },
+      {
+        "id": "c",
+        "text": "६"
+      },
+      {
+        "id": "d",
+        "text": "१",
+        "misconception": "gives_remainder",
+        "expression": "19 % 3"
+      }
+    ],
+    "answer": "c",
+    "expression": "19 // 3"
+  },
+  {
+    "id": "m_mul_2digit_p1",
+    "skill": "m_mul_2digit",
+    "prompt": {
+      "mr": "२४ × ३ = ?",
+      "en": "24 × 3 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६१२",
+        "misconception": "no_regroup",
+        "expression": "6 * 100 + 12"
+      },
+      {
+        "id": "b",
+        "text": "७२"
+      },
+      {
+        "id": "c",
+        "text": "६२",
+        "misconception": "forgets_carry",
+        "expression": "24 * 3 - 10"
+      },
+      {
+        "id": "d",
+        "text": "२७",
+        "misconception": "times_as_plus",
+        "expression": "24 + 3"
+      }
+    ],
+    "answer": "b",
+    "expression": "24 * 3"
+  },
+  {
+    "id": "m_mul_2digit_p2",
+    "skill": "m_mul_2digit",
+    "prompt": {
+      "mr": "२३ × ३ = ?",
+      "en": "23 × 3 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२९",
+        "misconception": "tens_not_multiplied",
+        "expression": "20 + 3 * 3"
+      },
+      {
+        "id": "b",
+        "text": "६६"
+      },
+      {
+        "id": "c",
+        "text": "२६",
+        "misconception": "times_as_plus",
+        "expression": "23 + 3"
+      },
+      {
+        "id": "d",
+        "text": "६९"
+      }
+    ],
+    "answer": "d",
+    "expression": "23 * 3"
+  },
+  {
+    "id": "m_mul_2digit_p3",
+    "skill": "m_mul_2digit",
+    "prompt": {
+      "mr": "१६ × ५ = ?",
+      "en": "16 × 5 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "८०"
+      },
+      {
+        "id": "b",
+        "text": "२१",
+        "misconception": "times_as_plus",
+        "expression": "16 + 5"
+      },
+      {
+        "id": "c",
+        "text": "५३०",
+        "misconception": "no_regroup",
+        "expression": "5 * 100 + 30"
+      },
+      {
+        "id": "d",
+        "text": "५०",
+        "misconception": "forgets_carry",
+        "expression": "16 * 5 - 30"
+      }
+    ],
+    "answer": "a",
+    "expression": "16 * 5"
+  },
+  {
+    "id": "m_mul_2digit_p4",
+    "skill": "m_mul_2digit",
+    "prompt": {
+      "mr": "३७ × २ = ?",
+      "en": "37 × 2 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६४",
+        "misconception": "forgets_carry",
+        "expression": "37 * 2 - 10"
+      },
+      {
+        "id": "b",
+        "text": "६१४",
+        "misconception": "no_regroup",
+        "expression": "6 * 100 + 14"
+      },
+      {
+        "id": "c",
+        "text": "७४"
+      },
+      {
+        "id": "d",
+        "text": "३९",
+        "misconception": "times_as_plus",
+        "expression": "37 + 2"
+      }
+    ],
+    "answer": "c",
+    "expression": "37 * 2"
+  },
+  {
+    "id": "m_mul_2digit_p5",
+    "skill": "m_mul_2digit",
+    "prompt": {
+      "mr": "१२ × ४ = ?",
+      "en": "12 × 4 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१६",
+        "misconception": "times_as_plus",
+        "expression": "12 + 4"
+      },
+      {
+        "id": "b",
+        "text": "१८",
+        "misconception": "tens_not_multiplied",
+        "expression": "10 + 2 * 4"
+      },
+      {
+        "id": "c",
+        "text": "४८"
+      },
+      {
+        "id": "d",
+        "text": "४४"
+      }
+    ],
+    "answer": "c",
+    "expression": "12 * 4"
+  },
+  {
+    "id": "m_mul_2digit_p6",
+    "skill": "m_mul_2digit",
+    "prompt": {
+      "mr": "३२ × ३ = ?",
+      "en": "32 × 3 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३५",
+        "misconception": "times_as_plus",
+        "expression": "32 + 3"
+      },
+      {
+        "id": "b",
+        "text": "९५"
+      },
+      {
+        "id": "c",
+        "text": "३६",
+        "misconception": "tens_not_multiplied",
+        "expression": "30 + 2 * 3"
+      },
+      {
+        "id": "d",
+        "text": "९६"
+      }
+    ],
+    "answer": "d",
+    "expression": "32 * 3"
+  },
+  {
+    "id": "m_fraction_p1",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "एका भाकरीचे ४ समान भाग केले. त्यांतला १ भाग खाल्ला. किती भाकरी खाल्ली?",
+      "en": "A bhakri is cut into 4 equal parts and 1 part is eaten. How much of it was eaten?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१/३",
+        "misconception": "part_to_part",
+        "expression": "1 / (4 - 1)"
+      },
+      {
+        "id": "b",
+        "text": "१/५"
+      },
+      {
+        "id": "c",
+        "text": "१/४"
+      },
+      {
+        "id": "d",
+        "text": "४/१",
+        "misconception": "fraction_flipped",
+        "expression": "4 / 1"
+      }
+    ],
+    "answer": "c",
+    "expression": "1 / 4"
+  },
+  {
+    "id": "m_fraction_p2",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "सर्वांत मोठा अपूर्णांक कोणता?",
+      "en": "Which fraction is the largest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१/३"
+      },
+      {
+        "id": "b",
+        "text": "१/२"
+      },
+      {
+        "id": "c",
+        "text": "१/६"
+      },
+      {
+        "id": "d",
+        "text": "१/८",
+        "misconception": "big_denominator",
+        "expression": "1 / 8"
+      }
+    ],
+    "answer": "b",
+    "expression": "max(1/2, 1/3, 1/6, 1/8)"
+  },
+  {
+    "id": "m_fraction_p3",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "एका पट्टीचे ५ समान भाग आहेत. ३ भाग रंगवले. पट्टीचा किती भाग रंगवला?",
+      "en": "A strip has 5 equal parts and 3 are coloured. What fraction is coloured?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "३/५"
+      },
+      {
+        "id": "b",
+        "text": "५/३",
+        "misconception": "fraction_flipped",
+        "expression": "5 / 3"
+      },
+      {
+        "id": "c",
+        "text": "३/२",
+        "misconception": "part_to_part",
+        "expression": "3 / (5 - 3)"
+      },
+      {
+        "id": "d",
+        "text": "२/५"
+      }
+    ],
+    "answer": "a",
+    "expression": "3 / 5"
+  },
+  {
+    "id": "m_fraction_p4",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "८ चा अर्धा भाग किती?",
+      "en": "What is half of 8?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "६",
+        "misconception": "divide_as_minus",
+        "expression": "8 - 2"
+      },
+      {
+        "id": "b",
+        "text": "१६",
+        "misconception": "divide_as_times",
+        "expression": "8 * 2"
+      },
+      {
+        "id": "c",
+        "text": "२"
+      },
+      {
+        "id": "d",
+        "text": "४"
+      }
+    ],
+    "answer": "d",
+    "expression": "8 / 2"
+  },
+  {
+    "id": "m_fraction_p5",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "२/७ + ३/७ = ?",
+      "en": "2/7 + 3/7 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१/७"
+      },
+      {
+        "id": "b",
+        "text": "५/७"
+      },
+      {
+        "id": "c",
+        "text": "६/७"
+      },
+      {
+        "id": "d",
+        "text": "५/१४",
+        "misconception": "adds_denominators",
+        "expression": "(2 + 3) / (7 + 7)"
+      }
+    ],
+    "answer": "b",
+    "expression": "2/7 + 3/7"
+  },
+  {
+    "id": "m_fraction_p6",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "सर्वांत मोठा अपूर्णांक कोणता?",
+      "en": "Which fraction is the largest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१/९"
+      },
+      {
+        "id": "b",
+        "text": "१/१०",
+        "misconception": "big_denominator",
+        "expression": "1 / 10"
+      },
+      {
+        "id": "c",
+        "text": "१/४"
+      },
+      {
+        "id": "d",
+        "text": "१/५"
+      }
+    ],
+    "answer": "c",
+    "expression": "max(1/4, 1/5, 1/9, 1/10)"
+  },
+  {
+    "id": "m_fraction_p7",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "सर्वांत लहान अपूर्णांक कोणता?",
+      "en": "Which fraction is the smallest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१/९"
+      },
+      {
+        "id": "b",
+        "text": "१/३"
+      },
+      {
+        "id": "c",
+        "text": "१/२",
+        "misconception": "big_denominator",
+        "expression": "1 / 2"
+      },
+      {
+        "id": "d",
+        "text": "१/७"
+      }
+    ],
+    "answer": "a",
+    "expression": "min(1/2, 1/3, 1/7, 1/9)"
+  },
+  {
+    "id": "m_fraction_p8",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "१/५ + २/५ = ?",
+      "en": "1/5 + 2/5 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "४/५"
+      },
+      {
+        "id": "b",
+        "text": "२/५"
+      },
+      {
+        "id": "c",
+        "text": "३/१०",
+        "misconception": "adds_denominators",
+        "expression": "(1 + 2) / (5 + 5)"
+      },
+      {
+        "id": "d",
+        "text": "३/५"
+      }
+    ],
+    "answer": "d",
+    "expression": "1/5 + 2/5"
+  },
+  {
+    "id": "m_fraction_p9",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "३/८ + २/८ = ?",
+      "en": "3/8 + 2/8 = ?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "५/१६",
+        "misconception": "adds_denominators",
+        "expression": "(3 + 2) / (8 + 8)"
+      },
+      {
+        "id": "b",
+        "text": "५/८"
+      },
+      {
+        "id": "c",
+        "text": "१/८"
+      },
+      {
+        "id": "d",
+        "text": "७/८"
+      }
+    ],
+    "answer": "b",
+    "expression": "3/8 + 2/8"
+  },
+  {
+    "id": "m_fraction_p10",
+    "skill": "m_fraction",
+    "prompt": {
+      "mr": "एका कागदाचे ७ समान भाग आहेत. २ भाग रंगवले. कागदाचा किती भाग रंगवला?",
+      "en": "A sheet has 7 equal parts and 2 are coloured. What fraction is coloured?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२/७"
+      },
+      {
+        "id": "b",
+        "text": "३/७"
+      },
+      {
+        "id": "c",
+        "text": "७/२",
+        "misconception": "fraction_flipped",
+        "expression": "7 / 2"
+      },
+      {
+        "id": "d",
+        "text": "२/५",
+        "misconception": "part_to_part",
+        "expression": "2 / (7 - 2)"
+      }
+    ],
+    "answer": "a",
+    "expression": "2 / 7"
+  },
+  {
+    "id": "r_letters_p1",
+    "skill": "r_letters",
+    "prompt": {
+      "mr": "‘घर’ या शब्दाचे पहिले अक्षर कोणते?",
+      "en": "What is the first letter of 'घर' (house)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "ग",
+        "text_en": "ga",
+        "misconception": "soundalike_letter"
+      },
+      {
+        "id": "b",
+        "text": "घ",
+        "text_en": "gha"
+      },
+      {
+        "id": "c",
+        "text": "ध",
+        "text_en": "dha",
+        "misconception": "lookalike_letter"
+      },
+      {
+        "id": "d",
+        "text": "र",
+        "text_en": "ra",
+        "misconception": "letter_position"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "r_letters_p2",
+    "skill": "r_letters",
+    "prompt": {
+      "mr": "‘भजन’ या शब्दाचे पहिले अक्षर कोणते?",
+      "en": "What is the first letter of 'भजन' (devotional song)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "भ",
+        "text_en": "bha"
+      },
+      {
+        "id": "b",
+        "text": "ब",
+        "text_en": "ba",
+        "misconception": "soundalike_letter"
+      },
+      {
+        "id": "c",
+        "text": "न",
+        "text_en": "na",
+        "misconception": "letter_position"
+      },
+      {
+        "id": "d",
+        "text": "म",
+        "text_en": "ma",
+        "misconception": "lookalike_letter"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "r_letters_p3",
+    "skill": "r_letters",
+    "prompt": {
+      "mr": "‘मगर’ या शब्दाचे शेवटचे अक्षर कोणते?",
+      "en": "What is the last letter of 'मगर' (crocodile)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "स",
+        "text_en": "sa"
+      },
+      {
+        "id": "b",
+        "text": "म",
+        "text_en": "ma",
+        "misconception": "letter_position"
+      },
+      {
+        "id": "c",
+        "text": "ग",
+        "text_en": "ga"
+      },
+      {
+        "id": "d",
+        "text": "र",
+        "text_en": "ra"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "r_letters_p4",
+    "skill": "r_letters",
+    "prompt": {
+      "mr": "‘वजन’ या शब्दाचे पहिले अक्षर कोणते?",
+      "en": "What is the first letter of 'वजन' (weight)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "न",
+        "text_en": "na",
+        "misconception": "letter_position"
+      },
+      {
+        "id": "b",
+        "text": "ब",
+        "text_en": "ba",
+        "misconception": "lookalike_letter"
+      },
+      {
+        "id": "c",
+        "text": "व",
+        "text_en": "va"
+      },
+      {
+        "id": "d",
+        "text": "ज",
+        "text_en": "ja"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "r_letters_p5",
+    "skill": "r_letters",
+    "prompt": {
+      "mr": "‘थर’ या शब्दाचे पहिले अक्षर कोणते?",
+      "en": "What is the first letter of 'थर' (layer)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "य",
+        "text_en": "ya",
+        "misconception": "lookalike_letter"
+      },
+      {
+        "id": "b",
+        "text": "र",
+        "text_en": "ra",
+        "misconception": "letter_position"
+      },
+      {
+        "id": "c",
+        "text": "त",
+        "text_en": "ta",
+        "misconception": "soundalike_letter"
+      },
+      {
+        "id": "d",
+        "text": "थ",
+        "text_en": "tha"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "r_words_p1",
+    "skill": "r_words",
+    "prompt": {
+      "mr": "बागेतल्या झाडांची काळजी कोण घेतो?",
+      "en": "Who looks after the plants in a garden?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "माळा",
+        "text_en": "garlands",
+        "misconception": "vowel_sign_changed"
+      },
+      {
+        "id": "b",
+        "text": "माळी",
+        "text_en": "gardener"
+      },
+      {
+        "id": "c",
+        "text": "ढग",
+        "text_en": "cloud"
+      },
+      {
+        "id": "d",
+        "text": "माळ",
+        "text_en": "necklace",
+        "misconception": "vowel_sign_dropped"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "r_words_p2",
+    "skill": "r_words",
+    "prompt": {
+      "mr": "अंधारात प्रकाशासाठी आपण काय लावतो?",
+      "en": "What do we light when it is dark?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "दवा",
+        "text_en": "medicine",
+        "misconception": "vowel_sign_dropped"
+      },
+      {
+        "id": "b",
+        "text": "दावा",
+        "text_en": "claim",
+        "misconception": "vowel_sign_changed"
+      },
+      {
+        "id": "c",
+        "text": "पाटी",
+        "text_en": "slate"
+      },
+      {
+        "id": "d",
+        "text": "दिवा",
+        "text_en": "lamp"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "r_words_p3",
+    "skill": "r_words",
+    "prompt": {
+      "mr": "यांपैकी आपण काय खातो?",
+      "en": "Which of these do we eat?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "फळी",
+        "text_en": "plank",
+        "misconception": "vowel_sign_changed"
+      },
+      {
+        "id": "b",
+        "text": "फाटक",
+        "text_en": "gate"
+      },
+      {
+        "id": "c",
+        "text": "फळे",
+        "text_en": "fruits"
+      },
+      {
+        "id": "d",
+        "text": "फळा",
+        "text_en": "blackboard",
+        "misconception": "vowel_sign_changed"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "r_words_p4",
+    "skill": "r_words",
+    "prompt": {
+      "mr": "पाण्यात कोण पोहतो?",
+      "en": "Who swims in water?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "मासा",
+        "text_en": "fish"
+      },
+      {
+        "id": "b",
+        "text": "मास",
+        "text_en": "month (old word)",
+        "misconception": "vowel_sign_dropped"
+      },
+      {
+        "id": "c",
+        "text": "माळा",
+        "text_en": "garlands"
+      },
+      {
+        "id": "d",
+        "text": "माशी",
+        "text_en": "housefly"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "r_words_p5",
+    "skill": "r_words",
+    "prompt": {
+      "mr": "कुलूप उघडायला काय लागते?",
+      "en": "What do we need to open a lock?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "किल्ली",
+        "text_en": "key"
+      },
+      {
+        "id": "b",
+        "text": "गल्ली",
+        "text_en": "lane"
+      },
+      {
+        "id": "c",
+        "text": "किल्ला",
+        "text_en": "fort",
+        "misconception": "vowel_sign_changed"
+      },
+      {
+        "id": "d",
+        "text": "कल्ला",
+        "text_en": "loud noise"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "r_words_p6",
+    "skill": "r_words",
+    "prompt": {
+      "mr": "घरात जाण्यासाठी आपण काय उघडतो?",
+      "en": "What do we open to enter a house?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "झाड",
+        "text_en": "tree"
+      },
+      {
+        "id": "b",
+        "text": "दार",
+        "text_en": "door"
+      },
+      {
+        "id": "c",
+        "text": "दर",
+        "text_en": "rate",
+        "misconception": "vowel_sign_dropped"
+      },
+      {
+        "id": "d",
+        "text": "दोर",
+        "text_en": "rope",
+        "misconception": "vowel_sign_changed"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "r_sentence_p1",
+    "skill": "r_sentence",
+    "prompt": {
+      "mr": "वाचा: ‘आई बाजारातून भाजी आणते.’ भाजी कोण आणते?",
+      "en": "Read: 'Mother brings vegetables from the market.' Who brings the vegetables?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "बाबा",
+        "text_en": "father",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "b",
+        "text": "भाजी",
+        "text_en": "vegetables",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "c",
+        "text": "बाजार",
+        "text_en": "market",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "d",
+        "text": "आई",
+        "text_en": "mother"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "r_sentence_p2",
+    "skill": "r_sentence",
+    "prompt": {
+      "mr": "वाचा: ‘राजू नदीवर पोहायला गेला.’ राजू कुठे गेला?",
+      "en": "Read: 'Raju went to the river to swim.' Where did Raju go?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "राजू",
+        "text_en": "Raju",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "b",
+        "text": "नदीवर",
+        "text_en": "to the river"
+      },
+      {
+        "id": "c",
+        "text": "शाळेत",
+        "text_en": "to school",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "d",
+        "text": "पोहायला",
+        "text_en": "to swim",
+        "misconception": "copies_a_word"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "r_sentence_p3",
+    "skill": "r_sentence",
+    "prompt": {
+      "mr": "वाचा: ‘काल पाऊस पडला म्हणून मीना घरीच थांबली.’ मीना घरी का थांबली?",
+      "en": "Read: 'It rained yesterday, so Meena stayed at home.' Why did Meena stay at home?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "पाऊस पडला म्हणून",
+        "text_en": "because it rained"
+      },
+      {
+        "id": "b",
+        "text": "शाळेला सुट्टी होती म्हणून",
+        "text_en": "because school was closed",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "c",
+        "text": "मीना थांबली म्हणून",
+        "text_en": "because Meena stayed",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "d",
+        "text": "ती आजारी होती म्हणून",
+        "text_en": "because she was ill",
+        "misconception": "guesses_from_life"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "r_sentence_p4",
+    "skill": "r_sentence",
+    "prompt": {
+      "mr": "वाचा: ‘कुत्रा मांजराच्या मागे धावला.’ पुढे कोण पळत होते?",
+      "en": "Read: 'The dog ran after the cat.' Who was running in front?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "कुत्रा",
+        "text_en": "dog",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "b",
+        "text": "ससा",
+        "text_en": "rabbit",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "c",
+        "text": "मांजर",
+        "text_en": "cat"
+      },
+      {
+        "id": "d",
+        "text": "कोणीच नाही",
+        "text_en": "nobody"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "r_sentence_p5",
+    "skill": "r_sentence",
+    "prompt": {
+      "mr": "वाचा: ‘सीमाने चार आंबे आणले आणि दोन खाल्ले.’ तिने किती आंबे खाल्ले?",
+      "en": "Read: 'Seema brought four mangoes and ate two.' How many mangoes did she eat?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "सहा",
+        "text_en": "six"
+      },
+      {
+        "id": "b",
+        "text": "चार",
+        "text_en": "four",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "c",
+        "text": "दोन",
+        "text_en": "two"
+      },
+      {
+        "id": "d",
+        "text": "एक",
+        "text_en": "one",
+        "misconception": "guesses_from_life"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "r_passage_p1",
+    "skill": "r_passage",
+    "prompt": {
+      "mr": "वाचा: ‘गौरी रोज झाडांना पाणी घालते. एकदा गौरी गावाला गेली. झाडे सुकू लागली. मग तिच्या भावाने झाडांना पाणी घातले.’ झाडे का सुकू लागली?",
+      "en": "Read: 'Gauri waters the plants every day. Once Gauri went to her village. The plants began to dry up. Then her brother watered them.' Why did the plants begin to dry up?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "पाणी मिळाले नाही म्हणून",
+        "text_en": "because they got no water"
+      },
+      {
+        "id": "b",
+        "text": "ऊन खूप होते म्हणून",
+        "text_en": "because it was very sunny",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "c",
+        "text": "माती नव्हती म्हणून",
+        "text_en": "because there was no soil",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "d",
+        "text": "भावाने पाणी घातले म्हणून",
+        "text_en": "because the brother watered them",
+        "misconception": "copies_a_word"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "r_passage_p2",
+    "skill": "r_passage",
+    "prompt": {
+      "mr": "वाचा: ‘कावळ्याला तहान लागली. मडक्यात पाणी खूप खाली होते. त्याने मडक्यात खडे टाकले. पाणी वर आले. मग कावळा पाणी प्यायला.’ कावळ्याने मडक्यात खडे का टाकले?",
+      "en": "Read: 'A crow was thirsty. The water in the pot was very low. It dropped pebbles into the pot. The water rose. Then the crow drank.' Why did the crow drop pebbles into the pot?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "मडके फोडायचे होते म्हणून",
+        "text_en": "because it wanted to break the pot",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "b",
+        "text": "पाणी खाली होते म्हणून तहान लागली",
+        "text_en": "it was thirsty because the water was low",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "c",
+        "text": "पाणी वर यावे म्हणून",
+        "text_en": "so that the water would rise"
+      },
+      {
+        "id": "d",
+        "text": "त्याला खेळायचे होते म्हणून",
+        "text_en": "because it wanted to play",
+        "misconception": "guesses_from_life"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "r_passage_p3",
+    "skill": "r_passage",
+    "prompt": {
+      "mr": "वाचा: ‘गौरी रोज झाडांना पाणी घालते. एकदा गौरी गावाला गेली. झाडे सुकू लागली. मग तिच्या भावाने झाडांना पाणी घातले.’ शेवटी झाडांना पाणी कोणी घातले?",
+      "en": "Read: 'Gauri waters the plants every day. Once Gauri went to her village. The plants began to dry up. Then her brother watered them.' Who watered the plants in the end?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "आईने",
+        "text_en": "mother",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "b",
+        "text": "कोणीच नाही",
+        "text_en": "nobody"
+      },
+      {
+        "id": "c",
+        "text": "गौरीने",
+        "text_en": "Gauri",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "d",
+        "text": "भावाने",
+        "text_en": "the brother"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "r_passage_p4",
+    "skill": "r_passage",
+    "prompt": {
+      "mr": "वाचा: ‘कावळ्याला तहान लागली. मडक्यात पाणी खूप खाली होते. त्याने मडक्यात खडे टाकले. पाणी वर आले. मग कावळा पाणी प्यायला.’ सर्वांत शेवटी काय झाले?",
+      "en": "Read: 'A crow was thirsty. The water in the pot was very low. It dropped pebbles into the pot. The water rose. Then the crow drank.' What happened last of all?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "कावळ्याला तहान लागली",
+        "text_en": "the crow became thirsty",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "b",
+        "text": "कावळा पाणी प्यायला",
+        "text_en": "the crow drank"
+      },
+      {
+        "id": "c",
+        "text": "मडके फुटले",
+        "text_en": "the pot broke",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "d",
+        "text": "पाऊस आला",
+        "text_en": "it rained",
+        "misconception": "guesses_from_life"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "r_passage_p5",
+    "skill": "r_passage",
+    "prompt": {
+      "mr": "वाचा: ‘कावळ्याला तहान लागली. मडक्यात पाणी खूप खाली होते. त्याने मडक्यात खडे टाकले. पाणी वर आले. मग कावळा पाणी प्यायला.’ या गोष्टीला कोणते नाव शोभेल?",
+      "en": "Read: 'A crow was thirsty. The water in the pot was very low. It dropped pebbles into the pot. The water rose. Then the crow drank.' Which title suits this story?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "फुटलेले मडके",
+        "text_en": "The broken pot",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "b",
+        "text": "पावसाळा",
+        "text_en": "The rainy season",
+        "misconception": "guesses_from_life"
+      },
+      {
+        "id": "c",
+        "text": "पाणी",
+        "text_en": "Water",
+        "misconception": "copies_a_word"
+      },
+      {
+        "id": "d",
+        "text": "हुशार कावळा",
+        "text_en": "The clever crow"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "m_word_problem_p1",
+    "skill": "m_word_problem",
+    "prompt": {
+      "mr": "मीनाकडे ३४ गोट्या होत्या. तिने १८ गोट्या भावाला दिल्या. आता तिच्याकडे किती गोट्या उरल्या?",
+      "en": "Meena had 34 marbles. She gave 18 to her brother. How many are left?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१६"
+      },
+      {
+        "id": "b",
+        "text": "५२",
+        "misconception": "wrong_operation",
+        "expression": "34 + 18"
+      },
+      {
+        "id": "c",
+        "text": "२६",
+        "misconception": "forgets_reduce",
+        "expression": "34 - 18 + 10"
+      },
+      {
+        "id": "d",
+        "text": "२४",
+        "misconception": "small_from_large",
+        "expression": "(3 - 1) * 10 + (8 - 4)"
+      }
+    ],
+    "answer": "a",
+    "expression": "34 - 18"
+  },
+  {
+    "id": "m_word_problem_p2",
+    "skill": "m_word_problem",
+    "prompt": {
+      "mr": "झाडावर २७ पक्षी होते. आणखी १५ पक्षी आले. आता झाडावर एकूण किती पक्षी आहेत?",
+      "en": "There were 27 birds on a tree. 15 more came. How many are there now?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "१२",
+        "misconception": "wrong_operation",
+        "expression": "27 - 15"
+      },
+      {
+        "id": "b",
+        "text": "३२",
+        "misconception": "forgets_carry",
+        "expression": "27 + 15 - 10"
+      },
+      {
+        "id": "c",
+        "text": "४२"
+      },
+      {
+        "id": "d",
+        "text": "३१२",
+        "misconception": "no_regroup",
+        "expression": "(2 + 1) * 100 + (7 + 5)"
+      }
+    ],
+    "answer": "c",
+    "expression": "27 + 15"
+  },
+  {
+    "id": "m_word_problem_p3",
+    "skill": "m_word_problem",
+    "prompt": {
+      "mr": "वहीची किंमत ६२ रुपये आहे. राजूकडे ४५ रुपये आहेत. त्याला आणखी किती रुपये लागतील?",
+      "en": "A notebook costs 62 rupees. Raju has 45 rupees. How many more rupees does he need?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२७",
+        "misconception": "forgets_reduce",
+        "expression": "62 - 45 + 10"
+      },
+      {
+        "id": "b",
+        "text": "२३",
+        "misconception": "small_from_large",
+        "expression": "(6 - 4) * 10 + (5 - 2)"
+      },
+      {
+        "id": "c",
+        "text": "१०७",
+        "misconception": "wrong_operation",
+        "expression": "62 + 45"
+      },
+      {
+        "id": "d",
+        "text": "१७"
+      }
+    ],
+    "answer": "d",
+    "expression": "62 - 45"
+  },
+  {
+    "id": "m_word_problem_p4",
+    "skill": "m_word_problem",
+    "prompt": {
+      "mr": "एका पिशवीत ६ पेरू आहेत. अशा ४ पिशव्यांत एकूण किती पेरू?",
+      "en": "One bag has 6 guavas. How many guavas are in 4 such bags?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२८"
+      },
+      {
+        "id": "b",
+        "text": "२४"
+      },
+      {
+        "id": "c",
+        "text": "१८",
+        "misconception": "group_missed",
+        "expression": "6 * 4 - 6"
+      },
+      {
+        "id": "d",
+        "text": "१०",
+        "misconception": "wrong_operation",
+        "expression": "6 + 4"
+      }
+    ],
+    "answer": "b",
+    "expression": "6 * 4"
+  },
+  {
+    "id": "m_word_problem_p5",
+    "skill": "m_word_problem",
+    "prompt": {
+      "mr": "वर्गात ५३ मुले-मुली आहेत. त्यांत २६ मुली आहेत. मुलगे किती आहेत?",
+      "en": "A class has 53 children. 26 of them are girls. How many are boys?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "२७"
+      },
+      {
+        "id": "b",
+        "text": "३७",
+        "misconception": "forgets_reduce",
+        "expression": "53 - 26 + 10"
+      },
+      {
+        "id": "c",
+        "text": "३३",
+        "misconception": "small_from_large",
+        "expression": "(5 - 2) * 10 + (6 - 3)"
+      },
+      {
+        "id": "d",
+        "text": "७९",
+        "misconception": "wrong_operation",
+        "expression": "53 + 26"
+      }
+    ],
+    "answer": "a",
+    "expression": "53 - 26"
+  }
+]

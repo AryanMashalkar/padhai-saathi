@@ -1,0 +1,543 @@
+[
+  {
+    "id": "card_m_count_100",
+    "skill": "m_count_100",
+    "title": {
+      "mr": "१०० पर्यंतच्या संख्या",
+      "en": "Numbers up to 100"
+    },
+    "body": {
+      "mr": "३९ नंतर ४० येते. ‘एकोण’ म्हणजे एक कमी. एकोणतीस म्हणजे तीसपेक्षा एक कमी. म्हणून एकोणतीस = २९.",
+      "en": "After 39 comes 40. 'Ekon' means one less. Ekontees is one less than thirty, so it is 29."
+    },
+    "activity": {
+      "mr": "फळ्यावर १ ते १०० चा तक्ता काढा. मुलांना एकोणतीस, एकोणचाळीस आणि एकोणपन्नास या संख्या शोधायला सांगा. प्रत्येक वेळी विचारा: ‘यानंतर कोणती संख्या येते?’",
+      "en": "Draw a 1 to 100 chart. Ask children to find ekontees (29), ekonchalis (39) and ekonpannas (49). Each time ask: 'Which number comes next?'"
+    },
+    "keywords": [
+      "संख्या",
+      "मोजणे",
+      "मोजायचे",
+      "अंक",
+      "एकोण",
+      "एकोणतीस",
+      "एकोणपन्नास",
+      "नंतर",
+      "आधी",
+      "शंभर",
+      "number",
+      "numbers",
+      "count",
+      "digits",
+      "hundred",
+      "before",
+      "after",
+      "sankhya",
+      "ank",
+      "ekon",
+      "mojne",
+      "shambhar"
+    ]
+  },
+  {
+    "id": "card_m_place_value",
+    "skill": "m_place_value",
+    "title": {
+      "mr": "दशक आणि एकक",
+      "en": "Tens and ones"
+    },
+    "body": {
+      "mr": "दहा सुट्या काड्यांचा एक गठ्ठा होतो. एका गठ्ठ्याला दशक म्हणतात. सुट्या काड्यांना एकक म्हणतात. ५७ मध्ये ५ दशक आणि ७ एकक आहेत. म्हणून ५ ची किंमत ५० आहे.",
+      "en": "Ten loose sticks make one bundle. A bundle is a ten (dashak). Loose sticks are ones (ekak). 57 has 5 tens and 7 ones, so the 5 is worth 50."
+    },
+    "activity": {
+      "mr": "प्रत्येक मुलाला सुट्या काड्या द्या. दहा काड्या झाल्या की गठ्ठा बांधायला सांगा. ५ गठ्ठे आणि १२ सुट्या काड्या ठेवा. विचारा: ‘आणखी एक गठ्ठा होईल का? आता किती झाले?’",
+      "en": "Give each child loose sticks. Whenever there are ten, tie a bundle. Put out 5 bundles and 12 loose sticks. Ask: 'Can we make one more bundle? How many now?'"
+    },
+    "keywords": [
+      "दशक",
+      "दशकाची",
+      "एकक",
+      "एककाची",
+      "स्थानिक",
+      "किंमत",
+      "गठ्ठा",
+      "काड्या",
+      "place",
+      "value",
+      "tens",
+      "ten",
+      "ones",
+      "bundle",
+      "dashak",
+      "ekak",
+      "sthanik",
+      "kimmat",
+      "gattha"
+    ]
+  },
+  {
+    "id": "card_m_compare",
+    "skill": "m_compare",
+    "title": {
+      "mr": "लहान-मोठी संख्या",
+      "en": "Comparing numbers"
+    },
+    "body": {
+      "mr": "आधी पाहा, कोणत्या संख्येत जास्त अंक आहेत. जास्त अंक असलेली संख्या मोठी. अंक सारखेच असतील तर डावीकडून पाहा. ६१ मध्ये ६ दशक आहेत. ३८ मध्ये ३ दशक आहेत. म्हणून ६१ मोठी.",
+      "en": "First see which number has more digits. That one is larger. If they have the same number of digits, compare from the left. 61 has 6 tens and 38 has 3 tens, so 61 is larger."
+    },
+    "activity": {
+      "mr": "मुलांना संख्यांची कार्डे द्या: ६१, ३८, ४५, २७. लहानापासून मोठ्यापर्यंत रांगेत उभे राहायला सांगा. विचारा: ‘आधी कोणता अंक पाहिला? का?’",
+      "en": "Give children number cards: 61, 38, 45, 27. Ask them to stand in order from smallest to largest. Ask: 'Which digit did you look at first? Why?'"
+    },
+    "keywords": [
+      "मोठी",
+      "मोठा",
+      "लहान",
+      "तुलना",
+      "लहान-मोठी",
+      "पेक्षा",
+      "जास्त",
+      "compare",
+      "comparing",
+      "larger",
+      "largest",
+      "smaller",
+      "smallest",
+      "bigger",
+      "greater",
+      "mothi",
+      "motha",
+      "lahan",
+      "tulna"
+    ]
+  },
+  {
+    "id": "card_m_add_no_carry",
+    "skill": "m_add_no_carry",
+    "title": {
+      "mr": "बेरीज",
+      "en": "Addition"
+    },
+    "body": {
+      "mr": "बेरीज म्हणजे एकत्र मिळवणे. एककाखाली एकक लिहा. दशकाखाली दशक लिहा. आधी एककांची बेरीज करा. मग दशकांची बेरीज करा. ३२ + ४५ = ७७.",
+      "en": "Adding means putting together. Write ones under ones and tens under tens. Add the ones first, then the tens. 32 + 45 = 77."
+    },
+    "activity": {
+      "mr": "जमिनीवर ‘दशक’ आणि ‘एकक’ असे दोन रकाने आखा. ३२ आणि ४५ काड्यांनी मांडा. आधी सुट्या काड्या मोजा, मग गठ्ठे मोजा.",
+      "en": "Draw two columns, tens and ones, on the floor. Lay out 32 and 45 with sticks. Count the loose sticks first, then the bundles."
+    },
+    "keywords": [
+      "बेरीज",
+      "बेरजेचे",
+      "बेरजेत",
+      "मिळवणे",
+      "अधिक",
+      "add",
+      "adding",
+      "addition",
+      "plus",
+      "sum",
+      "berij",
+      "beriz",
+      "milavne"
+    ]
+  },
+  {
+    "id": "card_m_sub_no_borrow",
+    "skill": "m_sub_no_borrow",
+    "title": {
+      "mr": "वजाबाकी",
+      "en": "Subtraction"
+    },
+    "body": {
+      "mr": "वजाबाकी म्हणजे काढून घेणे. किती उरले ते शोधणे. आधी एककातून एकक काढा. मग दशकातून दशक काढा. ७८ − ३५ = ४३.",
+      "en": "Subtracting means taking away and finding what is left. Take ones from ones first, then tens from tens. 78 − 35 = 43."
+    },
+    "activity": {
+      "mr": "७ गठ्ठे आणि ८ सुट्या काड्या ठेवा. त्यांतून ३ गठ्ठे आणि ५ काड्या काढायला सांगा. किती उरले ते मुलांनी मोजावे.",
+      "en": "Put out 7 bundles and 8 loose sticks. Ask a child to take away 3 bundles and 5 sticks. The children count what is left."
+    },
+    "keywords": [
+      "वजाबाकी",
+      "वजाबाकीचे",
+      "वजा",
+      "काढून",
+      "उरले",
+      "उणे",
+      "subtract",
+      "subtracting",
+      "subtraction",
+      "minus",
+      "vajabaki",
+      "vajabaaki"
+    ]
+  },
+  {
+    "id": "card_m_add_carry",
+    "skill": "m_add_carry",
+    "title": {
+      "mr": "हातच्याची बेरीज",
+      "en": "Addition with carrying"
+    },
+    "body": {
+      "mr": "४७ + ३८ करू. ७ + ८ = १५. १५ म्हणजे १ दशक आणि ५ एकक. ५ एककाखाली लिहा. १ दशक हातचा घ्या. आता ४ + ३ + १ = ८ दशक. उत्तर ८५.",
+      "en": "Let us do 47 + 38. 7 + 8 = 15, which is 1 ten and 5 ones. Write 5 under the ones and carry 1 ten. Now 4 + 3 + 1 = 8 tens. The answer is 85."
+    },
+    "activity": {
+      "mr": "४७ आणि ३८ काड्यांनी मांडा. सुट्या काड्या एकत्र करा: १५ होतात. त्यांतल्या दहांचा गठ्ठा बांधून दशकाच्या रकान्यात ठेवा. विचारा: ‘हातचा म्हणजे नक्की काय?’",
+      "en": "Lay out 47 and 38 with sticks. Put the loose sticks together: 15. Tie ten of them and move the bundle to the tens column. Ask: 'What exactly is the carried one?'"
+    },
+    "keywords": [
+      "हातचा",
+      "हातच्याची",
+      "हातच्याचा",
+      "हातचे",
+      "बेरीज",
+      "carry",
+      "carrying",
+      "carried",
+      "regroup",
+      "addition",
+      "add",
+      "hatcha",
+      "hatchyachi",
+      "berij"
+    ]
+  },
+  {
+    "id": "card_m_sub_borrow",
+    "skill": "m_sub_borrow",
+    "title": {
+      "mr": "हातच्याची वजाबाकी",
+      "en": "Subtraction with borrowing"
+    },
+    "body": {
+      "mr": "५२ − २८ करू. २ मधून ८ जात नाहीत. म्हणून ५ दशकांतला १ दशक सोडवा. आता १२ एकक आणि ४ दशक झाले. १२ − ८ = ४. ४ − २ = २. उत्तर २४.",
+      "en": "Let us do 52 − 28. We cannot take 8 from 2. So open 1 of the 5 tens. Now there are 12 ones and 4 tens. 12 − 8 = 4 and 4 − 2 = 2. The answer is 24."
+    },
+    "activity": {
+      "mr": "५ गठ्ठे आणि २ सुट्या काड्या ठेवा. २८ काढायला सांगा. सुट्या काड्या पुरत नाहीत, म्हणून एक गठ्ठा सोडा. विचारा: ‘आता किती गठ्ठे उरले?’",
+      "en": "Put out 5 bundles and 2 loose sticks. Ask for 28 to be taken away. There are not enough loose sticks, so open a bundle. Ask: 'How many bundles are left now?'"
+    },
+    "keywords": [
+      "हातचा",
+      "हातच्याची",
+      "घेऊन",
+      "वजाबाकी",
+      "सोडवा",
+      "borrow",
+      "borrowing",
+      "regroup",
+      "subtraction",
+      "subtract",
+      "usna",
+      "usne",
+      "hatcha",
+      "hatchyachi",
+      "vajabaki",
+      "उसना",
+      "उसने"
+    ]
+  },
+  {
+    "id": "card_m_mul_groups",
+    "skill": "m_mul_groups",
+    "title": {
+      "mr": "गुणाकार",
+      "en": "Multiplication"
+    },
+    "body": {
+      "mr": "गुणाकार म्हणजे समान गटांची बेरीज. ४ ताटल्या आणि प्रत्येकीत ३ लाडू. ३ + ३ + ३ + ३ = १२. म्हणून ४ × ३ = १२.",
+      "en": "Multiplication is adding equal groups. 4 plates with 3 laddoos each: 3 + 3 + 3 + 3 = 12. So 4 × 3 = 12."
+    },
+    "activity": {
+      "mr": "मुलांना खडे द्या. ३-३ खड्यांचे ४ गट करायला सांगा. आधी गट मोजा, मग एकूण खडे मोजा. तेच ४ × ३ असे फळ्यावर लिहा.",
+      "en": "Give children pebbles. Ask them to make 4 groups of 3. Count the groups, then all the pebbles. Write the same thing as 4 × 3 on the board."
+    },
+    "keywords": [
+      "गुणाकार",
+      "गुणाकाराचे",
+      "गुणणे",
+      "गुणिले",
+      "पाढे",
+      "पाढा",
+      "गट",
+      "multiply",
+      "multiplying",
+      "multiplication",
+      "times",
+      "tables",
+      "table",
+      "groups",
+      "gunakar",
+      "padhe",
+      "padha",
+      "gunile",
+      "gat"
+    ]
+  },
+  {
+    "id": "card_m_division",
+    "skill": "m_division",
+    "title": {
+      "mr": "भागाकार",
+      "en": "Division"
+    },
+    "body": {
+      "mr": "भागाकार म्हणजे समान वाटणी. १२ लाडू ३ मुलांना समान वाटले. प्रत्येकाला ४ लाडू मिळाले. म्हणून १२ ÷ ३ = ४.",
+      "en": "Division is sharing equally. 12 laddoos are shared by 3 children. Each gets 4. So 12 ÷ 3 = 4."
+    },
+    "activity": {
+      "mr": "१२ खडे घ्या. ३ मुलांना एकेक करून समान वाटा. प्रत्येकाकडे किती आले ते मोजा. मग १३ खडे घेऊन पाहा: एक खडा उरतो, ती बाकी.",
+      "en": "Take 12 pebbles. Deal them one by one to 3 children. Count what each has. Then try 13 pebbles: one is left over, and that is the remainder."
+    },
+    "keywords": [
+      "भागाकार",
+      "भागाकाराचे",
+      "भागणे",
+      "भागिले",
+      "वाटणी",
+      "वाटणे",
+      "वाटले",
+      "बाकी",
+      "divide",
+      "dividing",
+      "division",
+      "share",
+      "sharing",
+      "remainder",
+      "bhagakar",
+      "bhagile",
+      "vatni",
+      "baki"
+    ]
+  },
+  {
+    "id": "card_m_mul_2digit",
+    "skill": "m_mul_2digit",
+    "title": {
+      "mr": "दोन अंकी संख्येचा गुणाकार",
+      "en": "Multiplying a two-digit number"
+    },
+    "body": {
+      "mr": "२४ × ३ करू. २४ म्हणजे २० आणि ४. २० × ३ = ६०. ४ × ३ = १२. ६० + १२ = ७२. दोन्ही भागांचा गुणाकार करायला विसरू नका.",
+      "en": "Let us do 24 × 3. 24 is 20 and 4. 20 × 3 = 60 and 4 × 3 = 12. 60 + 12 = 72. Remember to multiply both parts."
+    },
+    "activity": {
+      "mr": "२४ काड्यांचे ३ समान गट मांडा. आधी सगळ्या सुट्या काड्या मोजा, मग गठ्ठे मोजा. दहा सुट्या झाल्या की नवा गठ्ठा बांधा.",
+      "en": "Lay out 3 equal groups of 24 sticks. Count all the loose sticks first, then the bundles. Tie a new bundle whenever ten are loose."
+    },
+    "keywords": [
+      "दोन",
+      "अंकी",
+      "मोठा",
+      "गुणाकार",
+      "two",
+      "digit",
+      "multiplication",
+      "multiply",
+      "don",
+      "anki",
+      "gunakar"
+    ]
+  },
+  {
+    "id": "card_m_fraction",
+    "skill": "m_fraction",
+    "title": {
+      "mr": "अपूर्णांक",
+      "en": "Fractions"
+    },
+    "body": {
+      "mr": "एका भाकरीचे ४ समान भाग केले. त्यांतला एक भाग म्हणजे १/४. खालचा अंक सांगतो एकूण किती समान भाग. वरचा अंक सांगतो किती भाग घेतले. भाग जास्त केले की प्रत्येक भाग लहान होतो.",
+      "en": "A bhakri is cut into 4 equal parts. One part is 1/4. The bottom number tells how many equal parts there are. The top number tells how many are taken. More parts means each part is smaller."
+    },
+    "activity": {
+      "mr": "दोन सारखे कागद घ्या. एकाचे २ समान भाग करा, दुसऱ्याचे ८. एकेक भाग शेजारी ठेवा. विचारा: ‘१/२ मोठा की १/८? का?’",
+      "en": "Take two equal sheets of paper. Fold one into 2 equal parts and the other into 8. Put one part of each side by side. Ask: 'Which is larger, 1/2 or 1/8? Why?'"
+    },
+    "keywords": [
+      "अपूर्णांक",
+      "अपूर्णांकाची",
+      "अर्धा",
+      "अर्धे",
+      "पाव",
+      "छेद",
+      "अंश",
+      "भाग",
+      "fraction",
+      "fractions",
+      "half",
+      "quarter",
+      "numerator",
+      "denominator",
+      "apurnank",
+      "ardha",
+      "ardhe",
+      "pav",
+      "chhed",
+      "ansh"
+    ]
+  },
+  {
+    "id": "card_m_word_problem",
+    "skill": "m_word_problem",
+    "title": {
+      "mr": "शाब्दिक उदाहरणे",
+      "en": "Word problems"
+    },
+    "body": {
+      "mr": "उदाहरण दोनदा वाचा. काय दिले आहे? काय विचारले आहे? चित्र काढा. मग ठरवा: मिळवायचे, काढायचे, की समान गट करायचे?",
+      "en": "Read the problem twice. What is given? What is asked? Draw a picture. Then decide: put together, take away, or make equal groups?"
+    },
+    "activity": {
+      "mr": "एक उदाहरण मोठ्याने वाचा. मुलांनी ते अभिनय करून दाखवावे. अजून गणित करू नका. आधी विचारा: ‘शेवटी वस्तू वाढल्या की कमी झाल्या?’",
+      "en": "Read one problem aloud and let the children act it out. Do not calculate yet. First ask: 'In the end, are there more things or fewer?'"
+    },
+    "keywords": [
+      "शाब्दिक",
+      "उदाहरण",
+      "उदाहरणे",
+      "उदाहरणात",
+      "word",
+      "problem",
+      "problems",
+      "shabdik",
+      "udaharan",
+      "udaharane"
+    ]
+  },
+  {
+    "id": "card_r_letters",
+    "skill": "r_letters",
+    "title": {
+      "mr": "अक्षर ओळख",
+      "en": "Recognising letters"
+    },
+    "body": {
+      "mr": "काही अक्षरे सारखी दिसतात. ‘घ’ आणि ‘ध’ नीट पाहा. ‘ध’ ला वर छोटी गाठ असते. अक्षर बोटाने गिरवा आणि मोठ्याने म्हणा.",
+      "en": "Some letters look alike. Look closely at gha and dha. Dha has a small loop at the top. Trace the letter with a finger and say it aloud."
+    },
+    "activity": {
+      "mr": "जमिनीवर ‘घ’ आणि ‘ध’ मोठे काढा. मुलांनी त्यांवरून चालावे आणि अक्षर म्हणावे. मग ‘भ’ आणि ‘म’ घ्या.",
+      "en": "Draw a large gha and dha on the floor. Children walk along them and say the letter. Then do bha and ma."
+    },
+    "keywords": [
+      "अक्षर",
+      "अक्षरे",
+      "अक्षरओळख",
+      "मुळाक्षरे",
+      "स्वर",
+      "व्यंजन",
+      "letter",
+      "letters",
+      "alphabet",
+      "akshar",
+      "akshare",
+      "mulakshare"
+    ]
+  },
+  {
+    "id": "card_r_words",
+    "skill": "r_words",
+    "title": {
+      "mr": "शब्द वाचन",
+      "en": "Reading words"
+    },
+    "body": {
+      "mr": "काना, मात्रा आणि वेलांटी बदलली की शब्द बदलतो. ‘माळ’ आणि ‘माळी’ वेगळे आहेत. ‘फळा’ आणि ‘फळे’ वेगळे आहेत. प्रत्येक चिन्ह पाहून वाचा. जोडाक्षरात दोन व्यंजने एकत्र असतात, जसे ‘पत्र’ मध्ये ‘त्र’.",
+      "en": "When a vowel sign changes, the word changes. Maal (necklace) and maali (gardener) are different. Phala (blackboard) and phale (fruits) are different. Look at every sign as you read. A joined letter (jodakshar) puts two consonants together, like 'tra' in patra (letter)."
+    },
+    "activity": {
+      "mr": "फळ्यावर ‘फळ’ लिहा. काना, मात्रा, वेलांटी लावून ‘फळा’, ‘फळे’, ‘फळी’ करा. प्रत्येक शब्द वाचून मुलांना त्याचा अर्थ विचारा.",
+      "en": "Write 'phal' on the board. Add vowel signs to make phala, phale and phali. Read each word and ask what it means."
+    },
+    "keywords": [
+      "शब्द",
+      "वाचन",
+      "काना",
+      "मात्रा",
+      "वेलांटी",
+      "उकार",
+      "वाचणे",
+      "वाचता",
+      "word",
+      "words",
+      "vowel",
+      "sign",
+      "spelling",
+      "shabd",
+      "shabda",
+      "vachan",
+      "vachne",
+      "vachta",
+      "vachayche",
+      "kana",
+      "matra",
+      "velanti",
+      "jodakshar",
+      "जोडाक्षर",
+      "जोडाक्षरे"
+    ]
+  },
+  {
+    "id": "card_r_sentence",
+    "skill": "r_sentence",
+    "title": {
+      "mr": "वाक्य वाचन",
+      "en": "Reading a sentence"
+    },
+    "body": {
+      "mr": "वाक्य वाचल्यावर स्वतःला विचारा: कोण? काय केले? कुठे? ‘राजू नदीवर पोहायला गेला.’ कोण गेला? राजू. कुठे गेला? नदीवर.",
+      "en": "After reading a sentence, ask yourself: Who? Did what? Where? 'Raju went to the river to swim.' Who went? Raju. Where? To the river."
+    },
+    "activity": {
+      "mr": "फळ्यावर एक वाक्य लिहा. एका मुलाने वाचावे, दुसऱ्याने तसा अभिनय करावा. मग कोण, काय, कुठे हे प्रश्न विचारा.",
+      "en": "Write a sentence on the board. One child reads it and another acts it out. Then ask who, what and where."
+    },
+    "keywords": [
+      "वाक्य",
+      "वाक्ये",
+      "वाक्याचा",
+      "वाक्यात",
+      "वाचणे",
+      "वाचता",
+      "वाचायचे",
+      "sentence",
+      "sentences",
+      "vakya",
+      "vakyat"
+    ]
+  },
+  {
+    "id": "card_r_passage",
+    "skill": "r_passage",
+    "title": {
+      "mr": "उतारा वाचून समजणे",
+      "en": "Understanding a short passage"
+    },
+    "body": {
+      "mr": "उतारा हळू वाचा. आधी काय झाले? मग काय झाले? शेवटी काय झाले? उत्तर उताऱ्यात शोधा. मनाने सांगू नका.",
+      "en": "Read the passage slowly. What happened first? Then what? What happened last? Find the answer in the passage, not from imagination."
+    },
+    "activity": {
+      "mr": "छोटी गोष्ट वाचा. तिची चार वाक्ये वेगळ्या चिठ्ठ्यांवर लिहा. मुलांनी ती योग्य क्रमाने लावावीत आणि ‘का?’ या प्रश्नाचे उत्तर गोष्टीत दाखवावे.",
+      "en": "Read a short story. Write its four sentences on separate slips. Children put them in order and point to the answer to 'why?' in the story."
+    },
+    "keywords": [
+      "उतारा",
+      "उताऱ्यातील",
+      "उताऱ्यात",
+      "वाचणे",
+      "वाचायचा",
+      "वाचता",
+      "passage",
+      "comprehension",
+      "paragraph",
+      "utara",
+      "utaryat"
+    ]
+  }
+]

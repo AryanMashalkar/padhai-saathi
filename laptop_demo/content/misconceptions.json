@@ -1,0 +1,290 @@
+[
+  {
+    "id": "ekon",
+    "root_skill": "m_count_100",
+    "name": {
+      "mr": "‘एकोण’ म्हणजे एक कमी, हे लक्षात न येणे",
+      "en": "Misses that 'ekon-' means one less (writes 39 for ekontees, 29)"
+    }
+  },
+  {
+    "id": "digits_swapped",
+    "root_skill": "m_count_100",
+    "name": {
+      "mr": "दशक आणि एककाचे अंक उलटे लिहिणे",
+      "en": "Swaps the tens and ones digits (Marathi says the ones first)"
+    }
+  },
+  {
+    "id": "writes_as_heard",
+    "root_skill": "m_count_100",
+    "name": {
+      "mr": "ऐकले तसे सगळे अंक लिहिणे (४० आणि ५ = ४०५)",
+      "en": "Writes number words as heard (40 and 5 as 405)"
+    }
+  },
+  {
+    "id": "decade_crossing",
+    "root_skill": "m_count_100",
+    "name": {
+      "mr": "दशक बदलताना चुकणे",
+      "en": "Loses track when crossing to a new ten"
+    }
+  },
+  {
+    "id": "before_after",
+    "root_skill": "m_count_100",
+    "name": {
+      "mr": "‘आधी’ आणि ‘नंतर’ यांत गोंधळ",
+      "en": "Mixes up 'before' and 'after'"
+    }
+  },
+  {
+    "id": "face_value",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "दशकाचा अंक साधा अंक समजणे (५७ मधला ५ म्हणजे ५)",
+      "en": "Treats a tens digit as ones (the 5 in 57 is just 5)"
+    }
+  },
+  {
+    "id": "compares_ones",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "फक्त एककाचा अंक पाहून तुलना करणे",
+      "en": "Compares only the ones digits"
+    }
+  },
+  {
+    "id": "compares_first_digit",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "किती अंकी संख्या आहे ते न पाहता पहिल्या अंकाची तुलना करणे",
+      "en": "Compares first digits and ignores how many digits there are"
+    }
+  },
+  {
+    "id": "big_small_mixed",
+    "root_skill": "m_compare",
+    "name": {
+      "mr": "‘मोठी’ आणि ‘लहान’ यांत गोंधळ",
+      "en": "Mixes up 'largest' and 'smallest'"
+    }
+  },
+  {
+    "id": "wrong_sign",
+    "root_skill": "m_add_no_carry",
+    "name": {
+      "mr": "बेरीज आणि वजाबाकीच्या चिन्हांत गोंधळ",
+      "en": "Mixes up the plus and minus signs"
+    }
+  },
+  {
+    "id": "wrong_sign_sub",
+    "root_skill": "m_sub_no_borrow",
+    "name": {
+      "mr": "वजाबाकीच्या जागी बेरीज करणे",
+      "en": "Adds when the sign says subtract"
+    }
+  },
+  {
+    "id": "ones_only",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "फक्त एककाची क्रिया करणे, दशक तसेच ठेवणे",
+      "en": "Works on the ones and leaves the tens unchanged"
+    }
+  },
+  {
+    "id": "misaligned",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "एककाखाली एकक न मांडता दशकाखाली मांडणे",
+      "en": "Lines up a ones digit under the tens"
+    }
+  },
+  {
+    "id": "no_regroup",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "दहा एककांचा एक दशक न करता पूर्ण उत्तर लिहिणे (४७ + ३८ = ७१५)",
+      "en": "Writes the whole ones total instead of making a new ten (47 + 38 = 715)"
+    }
+  },
+  {
+    "id": "forgets_carry",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "हातचा मिळवायला विसरणे",
+      "en": "Forgets to add the carried ten"
+    }
+  },
+  {
+    "id": "small_from_large",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "वरचा अंक लहान असला की उलटी वजाबाकी करणे (५२ − २८ = ३६)",
+      "en": "Takes the smaller digit from the larger (52 − 28 = 36)"
+    }
+  },
+  {
+    "id": "forgets_reduce",
+    "root_skill": "m_place_value",
+    "name": {
+      "mr": "हातचा घेतल्यावर दशक एकने कमी न करणे",
+      "en": "Borrows a ten but does not reduce the tens"
+    }
+  },
+  {
+    "id": "minus_zero",
+    "root_skill": "m_sub_no_borrow",
+    "name": {
+      "mr": "शून्याची वजाबाकी चुकणे",
+      "en": "Makes any subtraction with zero equal zero"
+    }
+  },
+  {
+    "id": "times_as_plus",
+    "root_skill": "m_mul_groups",
+    "name": {
+      "mr": "गुणाकाराच्या जागी बेरीज करणे",
+      "en": "Adds instead of multiplying"
+    }
+  },
+  {
+    "id": "group_missed",
+    "root_skill": "m_mul_groups",
+    "name": {
+      "mr": "गट मोजताना एक गट सुटणे",
+      "en": "Loses one group while skip counting"
+    }
+  },
+  {
+    "id": "divide_as_minus",
+    "root_skill": "m_division",
+    "name": {
+      "mr": "भागाकाराच्या जागी वजाबाकी करणे",
+      "en": "Subtracts instead of sharing equally"
+    }
+  },
+  {
+    "id": "divide_as_times",
+    "root_skill": "m_division",
+    "name": {
+      "mr": "भागाकाराच्या जागी गुणाकार करणे",
+      "en": "Multiplies instead of dividing"
+    }
+  },
+  {
+    "id": "gives_remainder",
+    "root_skill": "m_division",
+    "name": {
+      "mr": "भागाकाराऐवजी बाकी सांगणे",
+      "en": "Gives the remainder as the answer"
+    }
+  },
+  {
+    "id": "tens_not_multiplied",
+    "root_skill": "m_mul_2digit",
+    "name": {
+      "mr": "फक्त एककाचा गुणाकार करणे, दशकाचा नाही",
+      "en": "Multiplies the ones but not the tens"
+    }
+  },
+  {
+    "id": "big_denominator",
+    "root_skill": "m_division",
+    "name": {
+      "mr": "छेद मोठा म्हणजे अपूर्णांक मोठा, असे समजणे",
+      "en": "Thinks a bigger denominator means a bigger fraction"
+    }
+  },
+  {
+    "id": "part_to_part",
+    "root_skill": "m_fraction",
+    "name": {
+      "mr": "घेतलेल्या भागाची तुलना उरलेल्या भागाशी करणे",
+      "en": "Compares the part taken with the part left, not the whole"
+    }
+  },
+  {
+    "id": "fraction_flipped",
+    "root_skill": "m_fraction",
+    "name": {
+      "mr": "अंश आणि छेद उलटे लिहिणे",
+      "en": "Swaps numerator and denominator"
+    }
+  },
+  {
+    "id": "adds_denominators",
+    "root_skill": "m_fraction",
+    "name": {
+      "mr": "छेदांचीही बेरीज करणे",
+      "en": "Adds the denominators too"
+    }
+  },
+  {
+    "id": "wrong_operation",
+    "root_skill": "r_sentence",
+    "name": {
+      "mr": "वाक्याचा अर्थ न समजता कोणतीही क्रिया करणे",
+      "en": "Picks an operation without understanding the sentence"
+    }
+  },
+  {
+    "id": "lookalike_letter",
+    "root_skill": "r_letters",
+    "name": {
+      "mr": "सारख्या दिसणाऱ्या अक्षरांत गोंधळ (घ-ध, भ-म)",
+      "en": "Mixes up letters that look alike (gha-dha, bha-ma)"
+    }
+  },
+  {
+    "id": "soundalike_letter",
+    "root_skill": "r_letters",
+    "name": {
+      "mr": "सारख्या आवाजाच्या अक्षरांत गोंधळ (ख-क, थ-त)",
+      "en": "Mixes up letters that sound alike (kha-ka, tha-ta)"
+    }
+  },
+  {
+    "id": "letter_position",
+    "root_skill": "r_letters",
+    "name": {
+      "mr": "पहिले आणि शेवटचे अक्षर यांत गोंधळ",
+      "en": "Mixes up the first and last letter"
+    }
+  },
+  {
+    "id": "vowel_sign_changed",
+    "root_skill": "r_letters",
+    "name": {
+      "mr": "काना, मात्रा, वेलांटी चुकीची वाचणे",
+      "en": "Misreads a vowel sign"
+    }
+  },
+  {
+    "id": "vowel_sign_dropped",
+    "root_skill": "r_letters",
+    "name": {
+      "mr": "काना, मात्रा, वेलांटी न वाचणे",
+      "en": "Skips a vowel sign"
+    }
+  },
+  {
+    "id": "copies_a_word",
+    "root_skill": "r_words",
+    "name": {
+      "mr": "अर्थ न समजता वाचलेलाच एखादा शब्द सांगणे",
+      "en": "Repeats words from the text without the meaning"
+    }
+  },
+  {
+    "id": "guesses_from_life",
+    "root_skill": "r_sentence",
+    "name": {
+      "mr": "मजकुरात नसलेले, मनाने उत्तर देणे",
+      "en": "Answers from imagination, not from the text"
+    }
+  }
+]

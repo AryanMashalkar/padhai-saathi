@@ -1,0 +1,12 @@
+@4e 0|
+M A noun names a person, place or thing ~ A verb tells what someone does ~ A pronoun is used in place of a noun
+Q Which word is a noun?|school|jump|slowly
+Q Which word is a verb?|write|chair|blue
+Q Which word is a pronoun?|he|boy|sing
+Q What is the plural of "box"?|boxes|boxs|boxies
+Q What is the plural of "child"?|children|childs|childes
+Q Fill in: The sun ___ in the east.|rises|rise|rising
+Q Fill in: We ___ to school every day.|go|goes|going
+Q What is the opposite of "early"?|late|soon|fast
+Q Which word describes? "a red kite"|red|kite|a
+Q Fill in: Ravi has a dog. ___ likes it.|He|She|They

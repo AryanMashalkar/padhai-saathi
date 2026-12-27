@@ -1,0 +1,12 @@
+@5e 0|
+M An adjective describes a noun ~ Use past tense for actions that are over ~ Prepositions like in, on, under show place
+Q What is the past tense of "go"?|went|goed|gone
+Q What is the past tense of "eat"?|ate|eated|eaten
+Q Which word is an adjective? "The tall tree fell."|tall|tree|fell
+Q Fill in: The cat is ___ the table. (below it)|under|on|over
+Q What is the plural of "leaf"?|leaves|leafs|leafes
+Q Fill in: She ___ a letter yesterday.|wrote|writes|write
+Q Which is a question word?|Where|Table|Happy
+Q What is a word similar in meaning to "happy"?|glad|sad|angry
+Q Fill in: This is ___ honest man.|an|a|many
+Q Comparative of "big" is|bigger|more big|biggest
